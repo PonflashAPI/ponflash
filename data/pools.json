@@ -1,0 +1,1456 @@
+{
+  "about": "The Ponflash universe: Robinhood stock tokens with two or more live Uniswap v3 pools on Robinhood Chain. Written by tools/scan-pools.mjs; a snapshot the app refreshes live.",
+  "scannedAt": "2026-12-24",
+  "ethUsd": 1526.14,
+  "minSideUsd": 200,
+  "codehash": "0x6c1fdd40002dcb440c7fff6a84171404d279ccb057803b65826f7546acd65630",
+  "wethUsdg": {
+    "fee": 100,
+    "address": "0x52e65B17fB6E5BA00Ed806f37Afcd2DaA50271Ca"
+  },
+  "stocks": [
+    {
+      "symbol": "NVDA",
+      "label": "NVIDIA",
+      "name": "NVIDIA • Robinhood Token",
+      "address": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC",
+      "priceUsd": 140.81,
+      "spreadBps": 63,
+      "depthUsd": 1410425,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "WETH",
+          "fee": 500,
+          "address": "0x62AB521f71431f78ac374CdbadC6cda3c8916b6C",
+          "stockIsToken0": false,
+          "priceUsd": 140.81,
+          "stockUsd": 557717,
+          "quoteUsd": 862728
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0xC0Be1cb0f674D9737C72B2A63fC542361185b807",
+          "stockIsToken0": false,
+          "priceUsd": 141.162,
+          "stockUsd": 479196,
+          "quoteUsd": 741714
+        },
+        {
+          "quote": "USDG",
+          "fee": 500,
+          "address": "0xd4EB21209C4D6093f80B5b84f5C45cc093EA14a3",
+          "stockIsToken0": false,
+          "priceUsd": 140.781,
+          "stockUsd": 1265823,
+          "quoteUsd": 252964
+        },
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xB944cec30Bd4175855215D767ADC81F39e5f7E2B",
+          "stockIsToken0": false,
+          "priceUsd": 141.133,
+          "stockUsd": 87138,
+          "quoteUsd": 128782
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0xc277560DF3689A401bA7deDd7626168b234Ceb5e",
+          "stockIsToken0": false,
+          "priceUsd": 140.28,
+          "stockUsd": 86626,
+          "quoteUsd": 33411
+        }
+      ]
+    },
+    {
+      "symbol": "SPCX",
+      "label": "SpaceX",
+      "name": "Space Exploration Technologies Corp. Class A Common Stock • Robi",
+      "address": "0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa",
+      "priceUsd": 155.576,
+      "spreadBps": 7,
+      "depthUsd": 886240,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 500,
+          "address": "0xc61284332117c3FB23A2A56cceFFD07F7aF60029",
+          "stockIsToken0": true,
+          "priceUsd": 155.576,
+          "stockUsd": 527054,
+          "quoteUsd": 940100
+        },
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xEb07d9587eFD1778dFb9c385Ec43EF6d5F9fE401",
+          "stockIsToken0": true,
+          "priceUsd": 155.467,
+          "stockUsd": 269356,
+          "quoteUsd": 471403
+        },
+        {
+          "quote": "WETH",
+          "fee": 500,
+          "address": "0xC3c9F0171490Ef0F4536fe493F3b0EbB5ee0CB5e",
+          "stockIsToken0": false,
+          "priceUsd": 155.565,
+          "stockUsd": 89830,
+          "quoteUsd": 240464
+        }
+      ]
+    },
+    {
+      "symbol": "USO",
+      "label": "United States Oil Fund",
+      "name": "United States Oil Fund • Robinhood Token",
+      "address": "0xa30FA36Db767ad9eD3f7a60fC79526fB4d56D344",
+      "priceUsd": 137.388,
+      "spreadBps": 13,
+      "depthUsd": 469110,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x02175608F1b5E6b5ed221cCFdC7Be197D111D915",
+          "stockIsToken0": false,
+          "priceUsd": 137.388,
+          "stockUsd": 560906,
+          "quoteUsd": 422450
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x6ED11C7DfD8e2ca5620eed29a7B9b53AE90dD0D2",
+          "stockIsToken0": false,
+          "priceUsd": 137.567,
+          "stockUsd": 46660,
+          "quoteUsd": 64955
+        }
+      ]
+    },
+    {
+      "symbol": "CRCL",
+      "label": "Circle",
+      "name": "Circle Internet Group • Robinhood Token",
+      "address": "0xdF0992E440dD0be65BD8439b609d6D4366bf1CB5",
+      "priceUsd": 46.7691,
+      "spreadBps": 31,
+      "depthUsd": 410927,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x654E4143e82a5824445Ade0824351C2A9ACD95a8",
+          "stockIsToken0": false,
+          "priceUsd": 46.7691,
+          "stockUsd": 1248808,
+          "quoteUsd": 383419
+        },
+        {
+          "quote": "WETH",
+          "fee": 10000,
+          "address": "0x754DdD4bF8E8635B4301a7f4Af2Ea7A82AB6cEA7",
+          "stockIsToken0": false,
+          "priceUsd": 46.9137,
+          "stockUsd": 42286,
+          "quoteUsd": 27508
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "label": "Coinbase",
+      "name": "Coinbase • Robinhood Token",
+      "address": "0x6330D8C3178a418788dF01a47479c0ce7CCF450b",
+      "priceUsd": 98.434,
+      "spreadBps": 27,
+      "depthUsd": 313690,
+      "logo": false,
+      "pools": [
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0x6707aeAc7D0e519B083219d27BB427364363183A",
+          "stockIsToken0": false,
+          "priceUsd": 98.434,
+          "stockUsd": 410257,
+          "quoteUsd": 299366
+        },
+        {
+          "quote": "USDG",
+          "fee": 500,
+          "address": "0x3a6eC0aa6C702323414d449B5F60f4B742A82dED",
+          "stockIsToken0": false,
+          "priceUsd": 98.1683,
+          "stockUsd": 29490,
+          "quoteUsd": 14325
+        }
+      ]
+    },
+    {
+      "symbol": "QQQ",
+      "label": "Invesco QQQ",
+      "name": "Invesco QQQ • Robinhood Token",
+      "address": "0xD5f3879160bc7c32ebb4dC785F8a4F505888de68",
+      "priceUsd": 678.989,
+      "spreadBps": 99,
+      "depthUsd": 270381,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 500,
+          "address": "0xD60A5d14dB690B7Afad71F76B108071D7175597d",
+          "stockIsToken0": false,
+          "priceUsd": 678.989,
+          "stockUsd": 924122,
+          "quoteUsd": 212491
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0xA40D00a55d43bA2d188039DCF88bD68f4F133E78",
+          "stockIsToken0": false,
+          "priceUsd": 680.774,
+          "stockUsd": 49424,
+          "quoteUsd": 115888
+        },
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xEbD78dcfc8a6b3A696f1E191aD1ff321f9579f79",
+          "stockIsToken0": false,
+          "priceUsd": 678.645,
+          "stockUsd": 7408,
+          "quoteUsd": 20768
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x171D5761E63799B49C4F11ebE33dE2Addf13e51b",
+          "stockIsToken0": false,
+          "priceUsd": 674.093,
+          "stockUsd": 4378,
+          "quoteUsd": 1057
+        }
+      ]
+    },
+    {
+      "symbol": "GLD",
+      "label": "SPDR Gold Trust",
+      "name": "SPDR Gold Trust • Robinhood Token",
+      "address": "0xC9a981FEE1F9DEc688bb123ccDeCc63D0deBFC4e",
+      "priceUsd": 331.227,
+      "spreadBps": 77,
+      "depthUsd": 257590,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x7A6A053eCCf1446A2633E05aA6D40D09381997ec",
+          "stockIsToken0": false,
+          "priceUsd": 331.227,
+          "stockUsd": 1280340,
+          "quoteUsd": 182291
+        },
+        {
+          "quote": "WETH",
+          "fee": 500,
+          "address": "0x26250bA84465454bc731F710E46F1f32b167d66B",
+          "stockIsToken0": false,
+          "priceUsd": 331.459,
+          "stockUsd": 39651,
+          "quoteUsd": 46769
+        },
+        {
+          "quote": "WETH",
+          "fee": 10000,
+          "address": "0x98996e833EA35EC17c3645Ca7b6Dd40d188564C4",
+          "stockIsToken0": false,
+          "priceUsd": 332.783,
+          "stockUsd": 33370,
+          "quoteUsd": 25572
+        },
+        {
+          "quote": "USDG",
+          "fee": 500,
+          "address": "0xBA2f1ed4cEB2169D538d1e614D847E83C5A55913",
+          "stockIsToken0": false,
+          "priceUsd": 331.221,
+          "stockUsd": 196326,
+          "quoteUsd": 8267
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0x3F82cBa4969c75F7b2F0dce9af3AC8a44C107099",
+          "stockIsToken0": false,
+          "priceUsd": 332.12,
+          "stockUsd": 1755,
+          "quoteUsd": 1429
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x32cb909aCF78354E08aa45639Ff5CD33767E730a",
+          "stockIsToken0": false,
+          "priceUsd": 330.23,
+          "stockUsd": 5088,
+          "quoteUsd": 381
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "label": "Tesla",
+      "name": "Tesla • Robinhood Token",
+      "address": "0x322F0929c4625eD5bAd873c95208D54E1c003b2d",
+      "priceUsd": 393.845,
+      "spreadBps": 101,
+      "depthUsd": 208395,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xf4ACdAEEB7022862A763C9B1B885e11191c889E3",
+          "stockIsToken0": true,
+          "priceUsd": 393.845,
+          "stockUsd": 131937,
+          "quoteUsd": 251443
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0xB349FB08C2712f3A70Bad40a4d006b68d67e888b",
+          "stockIsToken0": true,
+          "priceUsd": 391.085,
+          "stockUsd": 40544,
+          "quoteUsd": 48993
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0xA953CA88ff430e9487c60cA34d757414f4efdA07",
+          "stockIsToken0": false,
+          "priceUsd": 395.023,
+          "stockUsd": 26380,
+          "quoteUsd": 58248
+        },
+        {
+          "quote": "USDG",
+          "fee": 500,
+          "address": "0xc4f0172D6ac8DD294Dd1137D047d5E1893760236",
+          "stockIsToken0": true,
+          "priceUsd": 393.937,
+          "stockUsd": 9533,
+          "quoteUsd": 16213
+        }
+      ]
+    },
+    {
+      "symbol": "META",
+      "label": "Meta",
+      "name": "Meta Platforms • Robinhood Token",
+      "address": "0xc0D6457C16Cc70d6790Dd43521C899C87ce02f35",
+      "priceUsd": 730.547,
+      "spreadBps": 21,
+      "depthUsd": 188634,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 500,
+          "address": "0xBFEB2e8aDC8AD18878cB4c625e24030B9671E44D",
+          "stockIsToken0": false,
+          "priceUsd": 730.547,
+          "stockUsd": 174680,
+          "quoteUsd": 124904
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0xa4BdB396a69617eb7F70E2cc1EF526f7340b1B0d",
+          "stockIsToken0": false,
+          "priceUsd": 732.046,
+          "stockUsd": 32085,
+          "quoteUsd": 100529
+        },
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x107a7Cb40d8665360ba10E59471Af06150A50922",
+          "stockIsToken0": false,
+          "priceUsd": 731.285,
+          "stockUsd": 31645,
+          "quoteUsd": 91611
+        }
+      ]
+    },
+    {
+      "symbol": "MSTR",
+      "label": "Strategy",
+      "name": "Strategy Inc. • Robinhood Token",
+      "address": "0xec262a75e413fAfD0dF80480274532C79D42da09",
+      "priceUsd": 61.6615,
+      "spreadBps": 77,
+      "depthUsd": 145537,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "WETH",
+          "fee": 10000,
+          "address": "0x70504a6FafdbfB75fE971FAA4dD716e79aC5624c",
+          "stockIsToken0": false,
+          "priceUsd": 61.6615,
+          "stockUsd": 423084,
+          "quoteUsd": 100688
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x17578C0e0D15da44f31677263114F71aE76653EA",
+          "stockIsToken0": false,
+          "priceUsd": 61.1917,
+          "stockUsd": 73017,
+          "quoteUsd": 44850
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "label": "SPDR S&P 500 ETF",
+      "name": "SPDR S&P 500 ETF Trust • Robinhood Token",
+      "address": "0x117cc2133c37B721F49dE2A7a74833232B3B4C0C",
+      "priceUsd": 738.199,
+      "spreadBps": 17,
+      "depthUsd": 131428,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "WETH",
+          "fee": 500,
+          "address": "0xDDCBBa3666f578E3F09516f21Ff85BFee859AB5e",
+          "stockIsToken0": false,
+          "priceUsd": 738.199,
+          "stockUsd": 99248,
+          "quoteUsd": 261115
+        },
+        {
+          "quote": "USDG",
+          "fee": 500,
+          "address": "0xa7Bb1AC63BBaB0C44316E6c8C455213441689167",
+          "stockIsToken0": true,
+          "priceUsd": 737.935,
+          "stockUsd": 24638,
+          "quoteUsd": 29511
+        },
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xA43b424Bc609495AED4BCD88d654934b510B0aD9",
+          "stockIsToken0": true,
+          "priceUsd": 736.963,
+          "stockUsd": 7543,
+          "quoteUsd": 14086
+        }
+      ]
+    },
+    {
+      "symbol": "GOOGL",
+      "label": "Alphabet",
+      "name": "Alphabet Class A • Robinhood Token",
+      "address": "0x2e0847E8910a9732eB3fb1bb4b70a580ADAD4FE3",
+      "priceUsd": 289.846,
+      "spreadBps": 42,
+      "depthUsd": 125168,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 500,
+          "address": "0x34D0dC122CF9A8Eb296fC5e0D3A233625D7d19b7",
+          "stockIsToken0": true,
+          "priceUsd": 289.846,
+          "stockUsd": 233389,
+          "quoteUsd": 119997
+        },
+        {
+          "quote": "WETH",
+          "fee": 10000,
+          "address": "0x8c2B4303fA0B99d07A5D3E9411497A277e65b673",
+          "stockIsToken0": false,
+          "priceUsd": 290.949,
+          "stockUsd": 4325,
+          "quoteUsd": 4814
+        },
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x553e9a453425CD9B90919F317061FbC3794CC57a",
+          "stockIsToken0": true,
+          "priceUsd": 289.73,
+          "stockUsd": 886,
+          "quoteUsd": 846
+        }
+      ]
+    },
+    {
+      "symbol": "RDDT",
+      "label": "Reddit",
+      "name": "Reddit • Robinhood Token",
+      "address": "0x05b37Fb53A299a1b874A619e1c4C404D52C36F4C",
+      "priceUsd": 115.182,
+      "spreadBps": 35,
+      "depthUsd": 103742,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0xa8744E76aED23B05F0126335E7BD38f7935D19fe",
+          "stockIsToken0": true,
+          "priceUsd": 115.182,
+          "stockUsd": 92838,
+          "quoteUsd": 157373
+        },
+        {
+          "quote": "WETH",
+          "fee": 10000,
+          "address": "0xA541143F20D7b0643123064aBF25F423E375b531",
+          "stockIsToken0": true,
+          "priceUsd": 115.237,
+          "stockUsd": 9859,
+          "quoteUsd": 15281
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0x714187EeD11d8fc9500ff6798734c8BB63a8A19b",
+          "stockIsToken0": true,
+          "priceUsd": 114.839,
+          "stockUsd": 1045,
+          "quoteUsd": 3692
+        }
+      ]
+    },
+    {
+      "symbol": "DELL",
+      "label": "Dell",
+      "name": "Dell • Robinhood Token",
+      "address": "0x941AE714EC6D8130c7B75d67160Ca08f1e7d11Dd",
+      "priceUsd": 359.667,
+      "spreadBps": 68,
+      "depthUsd": 96032,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0xc30c89cB7815A1488b7998D15eEC73961707Fc5a",
+          "stockIsToken0": false,
+          "priceUsd": 359.667,
+          "stockUsd": 95748,
+          "quoteUsd": 95491
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0x61346CD249a6453fBa2ADa35f210376ac0B4957c",
+          "stockIsToken0": false,
+          "priceUsd": 362.13,
+          "stockUsd": 710,
+          "quoteUsd": 540
+        }
+      ]
+    },
+    {
+      "symbol": "AAPL",
+      "label": "Apple",
+      "name": "Apple • Robinhood Token",
+      "address": "0xaF3D76f1834A1d425780943C99Ea8A608f8a93f9",
+      "priceUsd": 343.195,
+      "spreadBps": 47,
+      "depthUsd": 89208,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "WETH",
+          "fee": 500,
+          "address": "0x8bb3514e2204E1cDF3Ac149EFEe7Ff04D91B719f",
+          "stockIsToken0": false,
+          "priceUsd": 343.195,
+          "stockUsd": 36743,
+          "quoteUsd": 80954
+        },
+        {
+          "quote": "USDG",
+          "fee": 500,
+          "address": "0xAae0d815EE56e4092a5E5C2911E676Fea50B2d6D",
+          "stockIsToken0": false,
+          "priceUsd": 343.157,
+          "stockUsd": 36531,
+          "quoteUsd": 47481
+        },
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x783C9bbB765047CFdD2b84b92b2Ca9F11D34b7Ed",
+          "stockIsToken0": false,
+          "priceUsd": 342.421,
+          "stockUsd": 15637,
+          "quoteUsd": 22954
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x3714aa8105DE1f384481B425788Af413748C1837",
+          "stockIsToken0": false,
+          "priceUsd": 341.606,
+          "stockUsd": 296,
+          "quoteUsd": 437
+        }
+      ]
+    },
+    {
+      "symbol": "GME",
+      "label": "GameStop",
+      "name": "GameStop • Robinhood Token",
+      "address": "0x1b0E319c6A659F002271B69dB8A7df2F911c153E",
+      "priceUsd": 21.2573,
+      "spreadBps": 64,
+      "depthUsd": 82988,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0xE9713f453aDB9245B19559790c96F470a18F2fDF",
+          "stockIsToken0": true,
+          "priceUsd": 21.2573,
+          "stockUsd": 116499,
+          "quoteUsd": 58792
+        },
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x0A0675689C2Ad2a3aDe86539BCbD27B6c0764e9d",
+          "stockIsToken0": true,
+          "priceUsd": 21.3599,
+          "stockUsd": 14707,
+          "quoteUsd": 21574
+        },
+        {
+          "quote": "USDG",
+          "fee": 500,
+          "address": "0xE2b46c905E12Ab8E2f864e4821a4325884C1B126",
+          "stockIsToken0": true,
+          "priceUsd": 21.3784,
+          "stockUsd": 20443,
+          "quoteUsd": 7111
+        },
+        {
+          "quote": "WETH",
+          "fee": 500,
+          "address": "0xc6BCC95043DC48C204bB2D57fb264a10Efe0a607",
+          "stockIsToken0": false,
+          "priceUsd": 21.3935,
+          "stockUsd": 2747,
+          "quoteUsd": 2377
+        }
+      ]
+    },
+    {
+      "symbol": "BMNR",
+      "label": "BitMine Immersion Technologies",
+      "name": "BitMine Immersion Technologies • Robinhood Token",
+      "address": "0x9a7842EDed60b0FE1e03eEc342C82A397c821eD0",
+      "priceUsd": 13.2123,
+      "spreadBps": 24,
+      "depthUsd": 78304,
+      "logo": false,
+      "pools": [
+        {
+          "quote": "WETH",
+          "fee": 10000,
+          "address": "0x5d79094DC442F44f2B7D08AB48e5E067B853Ed5e",
+          "stockIsToken0": false,
+          "priceUsd": 13.2123,
+          "stockUsd": 78089,
+          "quoteUsd": 192678
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0xC8AC4e3D0BCDce5FEf96da8BB46e4f52d5c84120",
+          "stockIsToken0": false,
+          "priceUsd": 13.2434,
+          "stockUsd": 215,
+          "quoteUsd": 464
+        }
+      ]
+    },
+    {
+      "symbol": "HIMS",
+      "label": "Hims & Hers",
+      "name": "Hims & Hers Health • Robinhood Token",
+      "address": "0xCceE82fE024c36fA15E1005edE3E9e4787e23D09",
+      "priceUsd": 13.3868,
+      "spreadBps": 7,
+      "depthUsd": 73101,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "WETH",
+          "fee": 10000,
+          "address": "0xd10E6245961D697d975963682ECe9979E9917fBC",
+          "stockIsToken0": false,
+          "priceUsd": 13.3868,
+          "stockUsd": 427295,
+          "quoteUsd": 45730
+        },
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xC8C90d3a1c1a24967E773ac2aD0d456BA3E31F64",
+          "stockIsToken0": false,
+          "priceUsd": 13.3967,
+          "stockUsd": 85383,
+          "quoteUsd": 27371
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "label": "AMD",
+      "name": "AMD • Robinhood Token",
+      "address": "0x86923f96303D656E4aa86D9d42D1e57ad2023fdC",
+      "priceUsd": 486.114,
+      "spreadBps": 54,
+      "depthUsd": 67753,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x48D284A2A4d3DC1b3Da08231Fe44317e7e7Aa51f",
+          "stockIsToken0": false,
+          "priceUsd": 486.114,
+          "stockUsd": 63651,
+          "quoteUsd": 73030
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0x5ca1B5e6Cb510b3bf53E7cd8f7d9B5a71b4a4dc0",
+          "stockIsToken0": false,
+          "priceUsd": 486.856,
+          "stockUsd": 3472,
+          "quoteUsd": 5970
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0xD6aF1dcB75cdAE4F2efc403A58eF023A51edC686",
+          "stockIsToken0": false,
+          "priceUsd": 484.237,
+          "stockUsd": 734,
+          "quoteUsd": 631
+        }
+      ]
+    },
+    {
+      "symbol": "BE",
+      "label": "Bloom Energy",
+      "name": "Bloom Energy • Robinhood Token",
+      "address": "0x822CC93fFD030293E9842c30BBD678F530701867",
+      "priceUsd": 216.51,
+      "spreadBps": 36,
+      "depthUsd": 58619,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x1baD145C8F06444E0dF81c28257cd20231Bd1f16",
+          "stockIsToken0": false,
+          "priceUsd": 216.51,
+          "stockUsd": 57599,
+          "quoteUsd": 81427
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0xe3ECA0Fa4A9Bd2C90852c94FE4A756dA11300489",
+          "stockIsToken0": false,
+          "priceUsd": 217.28,
+          "stockUsd": 1020,
+          "quoteUsd": 9840
+        }
+      ]
+    },
+    {
+      "symbol": "SLV",
+      "label": "iShares Silver Trust",
+      "name": "iShares Silver Trust • Robinhood Token",
+      "address": "0x411eFb0E7f985935DAec3D4C3ebaEa0d0AD7D89f",
+      "priceUsd": 37.8489,
+      "spreadBps": 54,
+      "depthUsd": 58059,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x8cB787e6c315D464775289BaD00FDD67d53Ecb3D",
+          "stockIsToken0": true,
+          "priceUsd": 37.8489,
+          "stockUsd": 137952,
+          "quoteUsd": 53793
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0xCa2734C70E3C348eDcDA36A6478c9275A0Ff0c90",
+          "stockIsToken0": false,
+          "priceUsd": 37.821,
+          "stockUsd": 4619,
+          "quoteUsd": 3140
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x0Fa7BC480885DCf58Ad2ef63eC7289cF2481D51c",
+          "stockIsToken0": true,
+          "priceUsd": 37.6457,
+          "stockUsd": 14623,
+          "quoteUsd": 1125
+        }
+      ]
+    },
+    {
+      "symbol": "MRNA",
+      "label": "Moderna",
+      "name": "Moderna • Robinhood Token",
+      "address": "0x43B07D15cE533bEc5476d70C22a78a1B2B662155",
+      "priceUsd": 250.893,
+      "spreadBps": 39,
+      "depthUsd": 57755,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xB40196272A6d2EB5edF6d93bc4DC39856AD95E0E",
+          "stockIsToken0": true,
+          "priceUsd": 250.893,
+          "stockUsd": 46342,
+          "quoteUsd": 108041
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0xA34d0667334074DF2d5BfD259e79E6B9cf1fA8Bf",
+          "stockIsToken0": true,
+          "priceUsd": 249.913,
+          "stockUsd": 11413,
+          "quoteUsd": 44904
+        }
+      ]
+    },
+    {
+      "symbol": "SGOV",
+      "label": "iShares 0-3 Month Treasury",
+      "name": "iShares 0-3 Month Treasury Bond • Robinhood Token",
+      "address": "0x92FD66527192E3e61d4DDd13322Aa222DE86F9B5",
+      "priceUsd": 101.589,
+      "spreadBps": 15,
+      "depthUsd": 49080,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xfAb520051f96F4D2a32c22B6a3dD7fFfdf231bFe",
+          "stockIsToken0": false,
+          "priceUsd": 101.589,
+          "stockUsd": 47540,
+          "quoteUsd": 190812
+        },
+        {
+          "quote": "USDG",
+          "fee": 500,
+          "address": "0x6Ba50150B17Ffd0972915Aaf04fFd5E8f4Fa49b4",
+          "stockIsToken0": false,
+          "priceUsd": 101.742,
+          "stockUsd": 1541,
+          "quoteUsd": 5336
+        }
+      ]
+    },
+    {
+      "symbol": "NFLX",
+      "label": "Netflix",
+      "name": "Netflix • Robinhood Token",
+      "address": "0xE0444EF8BF4eD74f74FD73686e2ddF4C1c5591E8",
+      "priceUsd": 64.6739,
+      "spreadBps": 30,
+      "depthUsd": 43329,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x59895C0302F41aEaa129D2fa2442CEc01E7eF45E",
+          "stockIsToken0": false,
+          "priceUsd": 64.6739,
+          "stockUsd": 42696,
+          "quoteUsd": 41835
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0xeA75eA625d83aE276b9ae8B0A3dC205916EE65cF",
+          "stockIsToken0": false,
+          "priceUsd": 64.868,
+          "stockUsd": 1494,
+          "quoteUsd": 4635
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "label": "Intel",
+      "name": "Intel • Robinhood Token",
+      "address": "0xc72b96e0E48ecd4DC75E1e45396e26300BC39681",
+      "priceUsd": 57.8043,
+      "spreadBps": 32,
+      "depthUsd": 39739,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x2e5a92f5013a64661A49312111be2e8aBd33F56a",
+          "stockIsToken0": false,
+          "priceUsd": 57.8043,
+          "stockUsd": 87951,
+          "quoteUsd": 39517
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0x1b375A9c30Ac43391AEFaE1bcf3a988D92458725",
+          "stockIsToken0": false,
+          "priceUsd": 57.9869,
+          "stockUsd": 1217,
+          "quoteUsd": 222
+        }
+      ]
+    },
+    {
+      "symbol": "TTWO",
+      "label": "Take-Two Interactive Software",
+      "name": "Take-Two Interactive Software • Robinhood Token",
+      "address": "0x5e81213613b6B86EaB4c6c50d718d34359459786",
+      "priceUsd": 211.276,
+      "spreadBps": 17,
+      "depthUsd": 32878,
+      "logo": false,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xD9Ab4b7fAe6DC2f7020134Ec744A8F53Ef3E5E24",
+          "stockIsToken0": true,
+          "priceUsd": 211.276,
+          "stockUsd": 71492,
+          "quoteUsd": 32237
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0xe69fE23b708362eF5817048F16E4171E0831341c",
+          "stockIsToken0": false,
+          "priceUsd": 211.631,
+          "stockUsd": 641,
+          "quoteUsd": 2574
+        }
+      ]
+    },
+    {
+      "symbol": "DJT",
+      "label": "Trump Media",
+      "name": "Trump Media & Technology Group • Robinhood Token",
+      "address": "0x1D11f0496982706C5e14A514D4E79F2e6BdE4516",
+      "priceUsd": 2.1335,
+      "spreadBps": 1446,
+      "depthUsd": 27231,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x31a89afd92F9397465649AD03226c52292fc1ae5",
+          "stockIsToken0": true,
+          "priceUsd": 2.1335,
+          "stockUsd": 24519,
+          "quoteUsd": 23228
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0x81b4Caac5d313ea0c831C4D16f8c23937602dCF1",
+          "stockIsToken0": false,
+          "priceUsd": 2.44206,
+          "stockUsd": 49086,
+          "quoteUsd": 4003
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "label": "Taiwan Semiconductor",
+      "name": "Taiwan Semiconductor Manufacturing • Robinhood Token",
+      "address": "0x58FfE4a942d3885bAa22D7520691F611EF09e7AA",
+      "priceUsd": 350.581,
+      "spreadBps": 71,
+      "depthUsd": 26506,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x07e8Ea83D4C1340774c8965125e26e12bf943bf1",
+          "stockIsToken0": true,
+          "priceUsd": 350.581,
+          "stockUsd": 29280,
+          "quoteUsd": 15918
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0x91280dB3392EA92C08d8134b5760Fb4798B69547",
+          "stockIsToken0": false,
+          "priceUsd": 353.064,
+          "stockUsd": 10588,
+          "quoteUsd": 13287
+        }
+      ]
+    },
+    {
+      "symbol": "AMC",
+      "label": "AMC Entertainment",
+      "name": "AMC Entertainment • Robinhood Token",
+      "address": "0x05a3d1Cd21d0C88145E82600E62e7E496e0F222B",
+      "priceUsd": 3.74024,
+      "spreadBps": 17,
+      "depthUsd": 26179,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xaA34feA710a1A737840329051D81D3B0B7C564d5",
+          "stockIsToken0": true,
+          "priceUsd": 3.74024,
+          "stockUsd": 24057,
+          "quoteUsd": 76412
+        },
+        {
+          "quote": "WETH",
+          "fee": 10000,
+          "address": "0xcF38764Ae8c92222Af4358A701871A6235Cfc7b7",
+          "stockIsToken0": true,
+          "priceUsd": 3.74651,
+          "stockUsd": 2122,
+          "quoteUsd": 6602
+        }
+      ]
+    },
+    {
+      "symbol": "LLY",
+      "label": "Eli Lilly",
+      "name": "Eli Lilly • Robinhood Token",
+      "address": "0x8005d266423c7ea827372c9c864491e5786600ea",
+      "priceUsd": 1327.75,
+      "spreadBps": 63,
+      "depthUsd": 25482,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0xF4274130137eeE20bAD928B593d992716516CEB9",
+          "stockIsToken0": false,
+          "priceUsd": 1327.75,
+          "stockUsd": 13837,
+          "quoteUsd": 55406
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0x666bA98aB094793e276215448F2485FD8e3c3CE5",
+          "stockIsToken0": false,
+          "priceUsd": 1336.12,
+          "stockUsd": 24652,
+          "quoteUsd": 7308
+        },
+        {
+          "quote": "USDG",
+          "fee": 500,
+          "address": "0xF212D02146a897F5F686E9d629F6A73da534324a",
+          "stockIsToken0": false,
+          "priceUsd": 1332.54,
+          "stockUsd": 5957,
+          "quoteUsd": 3042
+        },
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xD2038788ebe1e0BFd7C0A6112f09778F3aeAecA6",
+          "stockIsToken0": false,
+          "priceUsd": 1331.25,
+          "stockUsd": 2920,
+          "quoteUsd": 1296
+        }
+      ]
+    },
+    {
+      "symbol": "IBM",
+      "label": "IBM",
+      "name": "IBM • Robinhood Token",
+      "address": "0x980dcf6766FA79f5Cf0c4AAdb3ab477ff15a9619",
+      "priceUsd": 281.038,
+      "spreadBps": 53,
+      "depthUsd": 21893,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x8cD848ce18b829C5c769AFf27164078bB52e0E97",
+          "stockIsToken0": false,
+          "priceUsd": 281.038,
+          "stockUsd": 20498,
+          "quoteUsd": 38010
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0xA0A79bC62fC822f3bcDF0EBbc586031781c53a5B",
+          "stockIsToken0": false,
+          "priceUsd": 282.531,
+          "stockUsd": 1395,
+          "quoteUsd": 12306
+        }
+      ]
+    },
+    {
+      "symbol": "NU",
+      "label": "Nu Holdings",
+      "name": "Nu • Robinhood Token",
+      "address": "0x408c14038a04f7bD235329E26d2bf569ee20e250",
+      "priceUsd": 13.1396,
+      "spreadBps": 56,
+      "depthUsd": 16658,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0xb6d047637151f6De1d02028acdd187Aa9cb7AFE3",
+          "stockIsToken0": true,
+          "priceUsd": 13.1396,
+          "stockUsd": 15762,
+          "quoteUsd": 27841
+        },
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x0E3FaEd512E7909758EB924E6919e0057Bd6b45E",
+          "stockIsToken0": true,
+          "priceUsd": 13.2126,
+          "stockUsd": 2352,
+          "quoteUsd": 896
+        }
+      ]
+    },
+    {
+      "symbol": "RBLX",
+      "label": "Roblox",
+      "name": "Roblox • Robinhood Token",
+      "address": "0xF0C4BF4C582cb3836e98394b1d4e7B7281101bE8",
+      "priceUsd": 76.8021,
+      "spreadBps": 79,
+      "depthUsd": 12785,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x1BDB8e3A79Cb1a7F228808739311E23098D33d43",
+          "stockIsToken0": false,
+          "priceUsd": 76.8021,
+          "stockUsd": 7762,
+          "quoteUsd": 19528
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x2ef5945cd5664876b6481FdacFaA2942995a4DA8",
+          "stockIsToken0": false,
+          "priceUsd": 76.4731,
+          "stockUsd": 3826,
+          "quoteUsd": 15741
+        },
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0x6d25417718A8D6c529130a8ccC4BfBf0a18219D3",
+          "stockIsToken0": false,
+          "priceUsd": 77.0808,
+          "stockUsd": 1197,
+          "quoteUsd": 2353
+        }
+      ]
+    },
+    {
+      "symbol": "QUBT",
+      "label": "Quantum Computing Inc.",
+      "name": "Quantum Computing • Robinhood Token",
+      "address": "0x59818904ab4cE163b3cE4FfB64f2D6Ca02c434B4",
+      "priceUsd": 5.52418,
+      "spreadBps": 66,
+      "depthUsd": 4123,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x227Bbce9A81B3694b01754298a983Be3F9E44A93",
+          "stockIsToken0": true,
+          "priceUsd": 5.52418,
+          "stockUsd": 21442,
+          "quoteUsd": 2478
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x2E2a857C08aD6C09f1d1EC4FDB4Cc7cd06cF17f4",
+          "stockIsToken0": true,
+          "priceUsd": 5.53621,
+          "stockUsd": 3848,
+          "quoteUsd": 1414
+        },
+        {
+          "quote": "WETH",
+          "fee": 10000,
+          "address": "0xb0b255ecf93eE03E69B6780CB85da769c0C5E0Ea",
+          "stockIsToken0": false,
+          "priceUsd": 5.56059,
+          "stockUsd": 231,
+          "quoteUsd": 581
+        }
+      ]
+    },
+    {
+      "symbol": "JNJ",
+      "label": "Johnson & Johnson",
+      "name": "Johnson & Johnson • Robinhood Token",
+      "address": "0x03DfbBE0AC4E7bCDaFd08eD41A400326B77D8c80",
+      "priceUsd": 257.089,
+      "spreadBps": 21,
+      "depthUsd": 3942,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x8d39388EF11Bb78843130Bd74AB0e5d89fA76b30",
+          "stockIsToken0": true,
+          "priceUsd": 257.089,
+          "stockUsd": 7977,
+          "quoteUsd": 3307
+        },
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x7F0aCE18D1dCEd47063CF26e649bc8AB14D09e67",
+          "stockIsToken0": true,
+          "priceUsd": 256.558,
+          "stockUsd": 12887,
+          "quoteUsd": 636
+        }
+      ]
+    },
+    {
+      "symbol": "BA",
+      "label": "Boeing",
+      "name": "Boeing • Robinhood Token",
+      "address": "0x4D21483a44Bf67a86b77E3dA301411880797D452",
+      "priceUsd": 161.319,
+      "spreadBps": 21,
+      "depthUsd": 3066,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xc6517047b189c72D3bAa9eF37D1d28F27a63638a",
+          "stockIsToken0": true,
+          "priceUsd": 161.319,
+          "stockUsd": 22747,
+          "quoteUsd": 2706
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0xbf3904cAd0E63a4796CF806C21f2C1528B8eBE06",
+          "stockIsToken0": true,
+          "priceUsd": 161.66,
+          "stockUsd": 2143,
+          "quoteUsd": 360
+        }
+      ]
+    },
+    {
+      "symbol": "NET",
+      "label": "Cloudflare",
+      "name": "Cloudflare, Inc. Class A common stock • Robinhood Token",
+      "address": "0x116F00968269B7bfbaD4109cE591d6E74c0601d4",
+      "priceUsd": 393.997,
+      "spreadBps": 22965,
+      "depthUsd": 2915,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xA9Caebb1b2fB2b954F192572b309aEf1cAf6a330",
+          "stockIsToken0": true,
+          "priceUsd": 393.997,
+          "stockUsd": 2458,
+          "quoteUsd": 20639
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x06Abd56348164c673058dd5750812b059c054CA5",
+          "stockIsToken0": true,
+          "priceUsd": 1298.82,
+          "stockUsd": 457,
+          "quoteUsd": 5101
+        }
+      ]
+    },
+    {
+      "symbol": "BABA",
+      "label": "Alibaba",
+      "name": "Alibaba • Robinhood Token",
+      "address": "0xad25Ac6C84D497db898fa1E8387bf6Af3532a1c4",
+      "priceUsd": 85.2894,
+      "spreadBps": 42,
+      "depthUsd": 2256,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xa57ab582b310dd6f9e934EA1EEEa152741545E6A",
+          "stockIsToken0": false,
+          "priceUsd": 85.2894,
+          "stockUsd": 13949,
+          "quoteUsd": 1908
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x9EDa4BCb3EBfEdE532f3cAE3864fC0CEFff782Aa",
+          "stockIsToken0": false,
+          "priceUsd": 84.934,
+          "stockUsd": 1518,
+          "quoteUsd": 349
+        }
+      ]
+    },
+    {
+      "symbol": "UPS",
+      "label": "UPS",
+      "name": "UPS • Robinhood Token",
+      "address": "0xf23250dac154D05Bb671CB0d0eBEf3c635c79CE2",
+      "priceUsd": 114.934,
+      "spreadBps": 63,
+      "depthUsd": 2075,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0x5c67a84Ec5494ffE24E217B28dEbb96341014c86",
+          "stockIsToken0": false,
+          "priceUsd": 114.934,
+          "stockUsd": 1551,
+          "quoteUsd": 1773
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x3Ab74C45DceCC6A62898204Dd42143a816B44CB1",
+          "stockIsToken0": false,
+          "priceUsd": 114.209,
+          "stockUsd": 524,
+          "quoteUsd": 2555
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "label": "Marvell Technology",
+      "name": "Marvell Technology • Robinhood Token",
+      "address": "0x62fd0668e10D8B72339BE2DCF7643001688ff13B",
+      "priceUsd": 164.511,
+      "spreadBps": 94,
+      "depthUsd": 1901,
+      "logo": true,
+      "pools": [
+        {
+          "quote": "WETH",
+          "fee": 3000,
+          "address": "0x5201ea77c950aBB8d3706A20bF3b83d872E4A98b",
+          "stockIsToken0": false,
+          "priceUsd": 164.511,
+          "stockUsd": 1169,
+          "quoteUsd": 2964
+        },
+        {
+          "quote": "USDG",
+          "fee": 3000,
+          "address": "0xb5E892F0fC6dAAdDA5b927266FE7907e623e4843",
+          "stockIsToken0": false,
+          "priceUsd": 164.362,
+          "stockUsd": 3063,
+          "quoteUsd": 442
+        },
+        {
+          "quote": "USDG",
+          "fee": 10000,
+          "address": "0x06cc0b96Be1fa1d754CE2e1228F5d8c616F795b0",
+          "stockIsToken0": false,
+          "priceUsd": 162.979,
+          "stockUsd": 1293,
+          "quoteUsd": 290
+        }
+      ]
+    }
+  ]
+}
