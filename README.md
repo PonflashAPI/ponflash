@@ -45,12 +45,14 @@ PonFlash trades a token only when at least one of these is true at that moment, 
 
 The owner of PonFlash cannot add a token.
 
-## Contract
+## Engine contract
+
+This contract runs the flash cycles. It is not the $PONFLASH token.
 
 | | |
 | --- | --- |
 | Network | Robinhood Chain, chain id 4663 |
-| Address | [`0x27254B08d9A778d3dc299EB79a05b86e43154999`](https://robinhoodchain.blockscout.com/address/0x27254B08d9A778d3dc299EB79a05b86e43154999) |
+| Engine address | [`0x27254B08d9A778d3dc299EB79a05b86e43154999`](https://robinhoodchain.blockscout.com/address/0x27254B08d9A778d3dc299EB79a05b86e43154999) |
 | Source | [`contracts/src/PonFlash.sol`](contracts/src/PonFlash.sol), Solidity 0.8.28 |
 | Fee | 10% of profit, capped at 20% in the code |
 
