@@ -1,0 +1,13 @@
+node_modules
+contracts/out
+contracts/cache
+contracts/broadcast
+contracts/deployments.pending.json
+.env*
+*.key
+.DS_Store
+.vercel
+.shots
+.claude
+contracts/lib
+media/
