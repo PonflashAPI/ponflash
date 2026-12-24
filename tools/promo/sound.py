@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""The films' soundtracks, made from scratch: python3 tools/promo/sound.py film|works|use|xmas|yule|year|agent|gift <out.wav>. Each has its own tempo and key."""
+"""The films' soundtracks, made from scratch: python3 tools/promo/sound.py film|works|use|xmas|yule|year|agent|gift|show <out.wav>. Each has its own tempo and key."""
 import sys, wave
 import numpy as np
 
 FILM = sys.argv[1]
-SR, L = 44100, {'film': 20.0, 'works': 24.0, 'use': 21.0, 'xmas': 56.0, 'yule': 48.0, 'year': 48.0, 'agent': 14.0, 'gift': 24.0}[FILM]
+SR, L = 44100, {'film': 20.0, 'works': 24.0, 'use': 21.0, 'xmas': 56.0, 'yule': 48.0, 'year': 48.0, 'agent': 14.0, 'gift': 24.0, 'show': 39.0}[FILM]
 n = int(SR * L)
 mix = np.zeros((n + SR * 3, 2))
 rng = np.random.default_rng(7)
@@ -461,7 +461,59 @@ def gift():
     for a in np.arange(21, 23.2, .54): put(a, kick(), 0.5); put(a + .27, clap(), 0.25)
 
 
-{'film': film, 'works': works, 'use': use, 'xmas': xmas, 'yule': yule, 'year': year, 'agent': agent, 'gift': gift}[FILM]()
+def show():
+    """A savanna at dusk, airport lounge music with a scanner, and a prize fight that is mostly a heartbeat."""
+    def marimba(at, f, d):
+        put(at, ring(pluck(f, .7), .7), .3, -.15); put(at, ring(np.sin(2 * np.pi * f * 4 * t_(.12)) * np.exp(-t_(.12) * 40), .12), .06, .15)
+    # 1. the wild
+    t = t_(12.9); env = np.minimum(1, t / 1.2) * np.minimum(1, (12.9 - t) / .8)
+    put(0, sum(np.sin(2 * np.pi * f * t + np.sin(t * .7 + k)) for k, f in enumerate((73.4, 110, 146.8, 220))) * env, .07)
+    c = t_(.16); chirp = np.sin(2 * np.pi * 4300 * c) * (np.sin(2 * np.pi * 32 * c) > 0) * np.sin(np.pi * c / .16)
+    for i in range(24): put(.3 + i * .53 + (i % 3) * .05, chirp, .025, (-1) ** i * .7)
+    tune('D4:1 F4:.5 G4:.5 A4:1.5 C5:.5 A4:1 G4:1 F4:.5 G4:.5 D4:2 R:.5 A4:.5 C5:.5 D5:1.5 C5:.5 A4:1', .42, .4, 5.7, marimba)
+    for k in range(8): put(2.95 + k * .45, ring(bell(880 * 2 ** ((k % 3) * 4 / 12), .2), .2), .07, .7 - k * .07) if k < 6 else None
+    for k in range(10): put(5.9 + k * .27 * (1 - k * .015), kick()[:int(SR * .2)], .2 + k * .025)   # nerves
+    for k in range(7): put(7.45 + k * .45, ring(bell(880 * 2 ** ((k % 3) * 4 / 12), .2), .2), .08 - k * .008, .3 - k * .15)
+    for a, f in ((10.9, 293.7), (10.95, 370), (11, 440), (11.05, 587.3)): put(a, ring(saw(f, 1.8, .5), 1.8) * np.minimum(1, t_(1.8) * 8), .1); put(a, bell(f * 2, 1.6), .08)
+    put(10.9, kick(), .6)
+    # 2. the airport
+    a0, b = 13.0, .3
+    ch = [(220, 261.6, 329.6, 392), (293.7, 349.2, 440, 523.3), (196, 246.9, 293.7, 349.2), (261.6, 329.6, 392, 493.9)]
+    for i in range(42):
+        at = a0 + .1 + i * b; q = ch[i // 8 % 4]
+        if at > a0 + 12.4: break
+        if i % 4 in (0, 3): put(at, ring(pluck(q[0] / 2, .5), .5), .32)
+        if i % 8 in (1, 4, 6): [put(at, ring(pluck(f, .4), .4), .1, .3) for f in q[1:]]
+        put(at, hat(.05), .1 if i % 2 else .05, -.4)
+        if i % 8 in (2, 5): put(at, clap()[:3000], .06)
+    tune('E5:1.5 D5:.5 C5:1 A4:1 R:1 C5:.5 D5:.5 E5:2 F5:1.5 E5:.5 D5:1 B4:1 R:1 G4:.5 A4:.5 B4:2 C5:1.5 B4:.5 A4:1 E5:1 R:1 D5:.5 C5:.5 D5:2 E5:4', b, a0 + .1, a0 + 12.6, lambda at, f, d: put(at, ring(np.sin(2 * np.pi * f * t_(d) + .004 * f * np.sin(2 * np.pi * 5 * t_(d)) / 5) * np.minimum(1, t_(d) * 40), d), .1, .1))
+    g = t_(.09); beep = np.sin(2 * np.pi * 1320 * g) * np.minimum(1, (.09 - g) * 200)
+    z = t_(.42); buzz = np.sign(np.sin(2 * np.pi * 110 * z)) * (z < .4) * ((z % .22) < .17)
+    for a in (2.7, 5.5, 8.4): put(a0 + a - .2, beep, .16); put(a0 + a + .05, beep, .16)
+    for a in (2.7, 5.5): put(a0 + a + .4, buzz, .13); put(a0 + a + 1.25, whoosh(.6), .4)
+    for k, f in enumerate((1046.5, 1318.5, 1568, 2093)): put(a0 + 8.8 + k * .08, bell(f, 1.2), .15)
+    for k in range(9): put(a0 + 10.1 + k * .1, hat(.07), .13)
+    # 3. the fight
+    a0 = 26.0
+    def ding(at, v=.3):
+        for f in (830, 1245, 1990, 2790): put(at, bell(f, 1.8), v * .4)
+    put(a0 + .3, thunder(), .5)
+    crowd = lambda d: (lambda x: low(x, 14) - low(x, 90))(rng.standard_normal(int(SR * d)))
+    put(a0, crowd(2.7) * np.linspace(1, .5, int(SR * 2.7)), .5); ding(a0 + 2.7)
+    for k in range(9): put(a0 + .35 + k * .26, kick(), .5); put(a0 + .48 + k * .26, clap(), .2)
+    at, gap = a0 + 3.4, .8
+    while at < a0 + 8.5:
+        put(at, kick(), .75); put(at + .2, kick(), .4); at += gap; gap *= .9
+    ding(a0 + 5.6, .2)
+    s = t_(2.6); put(a0 + 6, np.sin(2 * np.pi * (300 * s + 130 * s * s)) * (.7 + .3 * np.sin(2 * np.pi * 13 * s)) * (s / 2.6) ** 1.5, .12)
+    p = t_(.3); put(a0 + 8.7, rng.standard_normal(len(p)) * np.exp(-p * 40) + np.sin(2 * np.pi * (700 * p - 900 * p * p)) * np.exp(-p * 12), .5)
+    ding(a0 + 9.05); put(a0 + 9.2, crowd(3.7) * np.minimum(1, t_(3.7) * 3), .7)
+    for a, fs in ((9.5, (392, 493.9, 587.3)), (9.75, (392, 493.9, 587.3)), (10, (523.3, 659.3, 784)), (10.6, (440, 554.4, 659.3)), (10.95, (587.3, 740, 880))):
+        for f in fs: put(a0 + a, ring(saw(f, .5 if a < 10.9 else 1.6, .7), .5 if a < 10.9 else 1.6), .13)
+        put(a0 + a, kick(), .6)
+
+
+{'film': film, 'works': works, 'use': use, 'xmas': xmas, 'yule': yule, 'year': year, 'agent': agent, 'gift': gift, 'show': show}[FILM]()
 out = mix[:n]
 fade = int(SR * 0.6)
 out[-fade:] *= np.linspace(1, 0, fade)[:, None]

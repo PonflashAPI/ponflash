@@ -218,4 +218,4 @@ function play(draw, length) {
   window.seek = (t) => { draw(t); comp.render(); }; window.LENGTH = length; window.ready = true;
 }
 
-export { T, RoundedBoxGeometry, lerp, clamp, span, io, out, back, seeded, scene, phys, PAINT, type, enter, boltGeo, silver, coinEdge, coinFace, coin, glowPlane, M, pose, disc, canvasTex, view, look, mix3, hop, air, play, silverPlate, liquid, glass, gold, r0 };
+export { T, RoundedBoxGeometry, lerp, clamp, span, io, out, back, seeded, scene, phys, PAINT, type, enter, boltGeo, silver, coinEdge, coinFace, coin, glowPlane, M, pose, disc, canvasTex, view, look, mix3, hop, air, play, silverPlate, liquid, glass, gold, code, r0 };
