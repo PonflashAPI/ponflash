@@ -56,3 +56,9 @@
 .app-pick, .app-pick * { color: #04140a; }
 @media (min-width: 861px) and (max-width: 1700px) { .scan .c-pools { display: none; } .scan td.c-route { max-width: 190px; overflow: hidden; text-overflow: ellipsis; } .scan th, .scan td { padding-inline: 6px; } }
 @media (max-width: 860px) { .scan .c-spread { display: none; } }
+
+/* the picked route and its ticker sit on a light ground, so their type is dark */
+.route-stock__sym { background: var(--lime); color: #08130a; }
+.route[aria-checked='true'], .route[aria-checked='true'] .route__label { color: #08130a; }
+.route[aria-checked='true'] .route__sub, .route[aria-checked='true'] .down { color: rgba(8, 19, 10, .74); }
+.route[aria-checked='true'] .up { color: #0a5a24; font-weight: 700; }
