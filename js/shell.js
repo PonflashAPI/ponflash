@@ -13,13 +13,13 @@ const PLATE = TOKEN.ca && TOKEN.buyUrl
 const icon = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const I = {
   home: icon('M4 11 12 4l8 7v9h-5v-6H9v6H4Z'), dash: icon('M4 13h6V4H4Zm10 7h6V4h-6ZM4 20h6v-4H4Z'), coin: icon('M4 18l5-6 4 3 7-9M15 6h5v5'),
-  bolt: icon('M13 3 5 14h6l-1 7 8-11h-6Z'), loop: icon('M4 9h13l-3-3M20 15H7l3 3'), hot: icon('M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-3 2-4 0 2 1 3 2 3 1-3-1-6 2-10Z'),
+  bot: icon('M5 8h14v11H5ZM12 8V4M9 12v2M15 12v2M2 12v3M22 12v3'), bolt: icon('M13 3 5 14h6l-1 7 8-11h-6Z'), loop: icon('M4 9h13l-3-3M20 15H7l3 3'), hot: icon('M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-3 2-4 0 2 1 3 2 3 1-3-1-6 2-10Z'),
   doc: icon('M6 3h9l4 4v14H6ZM9 11h7M9 15h7'), code: icon('m8 7-5 5 5 5M16 7l5 5-5 5'), fee: icon('M5 19 19 5M7 7h.01M17 17h.01'), link: icon('M9 5H5v14h14v-4M13 4h7v7M20 4l-9 9'),
 };
 const ext = (href, t) => [href, t, null, I.link, true];
 const MENU = [
   ['Overview', [['/', 'Home', 'home', I.home], ['/dashboard', 'Dashboard', 'dashboard', I.dash]]],
-  ['Arbitrage', [['/app', 'Flash board', 'app', I.bolt], ['/terminal?tab=loops', 'Coin loops', 'terminal:loops', I.loop]]],
+  ['Arbitrage', [['/agent', 'Agent', 'agent', I.bot], ['/app', 'Flash board', 'app', I.bolt], ['/terminal?tab=loops', 'Coin loops', 'terminal:loops', I.loop]]],
   ['Pons coins', [['/terminal', 'New coins', 'terminal:fresh', I.coin], ['/terminal?tab=hot', 'Busy coins', 'terminal:hot', I.hot]]],
   ['Learn', [['/docs', 'Docs', 'docs', I.doc], ['/docs#contract', 'Contract', null, I.code], ['/docs#fees', 'Fees and risks', null, I.fee]]],
   ['Links', [...(ENGINE.address ? [ext(`${CHAIN.explorer}/address/${ENGINE.address}`, 'View on chain')] : []), ext(PONS.docs, 'Pons API docs'), ext(SOCIAL.github, 'Code on GitHub'), ext(SOCIAL.x, 'Ponflash on X')]],
@@ -39,10 +39,10 @@ export function toast(message, { kind = 'info', ms = 2600 } = {}) {
 export function markMenu(id) { document.querySelectorAll('.side-menu a').forEach((a) => a.removeAttribute('aria-current')); const i = MENU.flatMap((g) => g[1]).findIndex((m) => m[2] === id); if (i >= 0) document.querySelectorAll('.side-menu a')[i].setAttribute('aria-current', 'page'); }
 
 const nav = document.querySelector('[data-shell="nav"]');
-const wallet = page === 'app' || page === 'terminal';
+const wallet = page === 'app' || page === 'terminal' || page === 'agent';
 nav.className = 'nav';
 nav.innerHTML = `<a class="nav__brand" href="/" aria-label="Ponflash home">${MARK}<span>ponflash</span></a>${PLATE}
-  ${page === 'home' ? `<nav class="nav__links" aria-label="Main"><a href="/dashboard">Dashboard</a><a href="/app">Flash board</a><a href="/terminal">Terminal</a><a href="/docs">Docs</a></nav><span class="nav__social">${GH}${X('nav__x')}</span><a class="pill pill--sm" href="/app">Open app</a>` : `<div class="nav__right"><span class="chainline" id="chainline">Robinhood Chain</span><span class="nav__social">${GH}${X('nav__x')}</span>${wallet ? '<button class="pill pill--sm" type="button" data-shell="wallet">Connect</button>' : ''}</div>`}`;
+  ${page === 'home' ? `<nav class="nav__links" aria-label="Main"><a href="/dashboard">Dashboard</a><a href="/app">Flash board</a><a href="/agent">Agent</a><a href="/terminal">Terminal</a><a href="/docs">Docs</a></nav><span class="nav__social">${GH}${X('nav__x')}</span><a class="pill pill--sm" href="/app">Open app</a>` : `<div class="nav__right"><span class="chainline" id="chainline">Robinhood Chain</span><span class="nav__social">${GH}${X('nav__x')}</span>${wallet ? '<button class="pill pill--sm" type="button" data-shell="wallet">Connect</button>' : ''}</div>`}`;
 if (page !== 'home' && page !== '404') {
   const side = document.createElement('nav');
   side.className = 'side-menu'; side.setAttribute('aria-label', 'Main');
@@ -52,7 +52,7 @@ if (page !== 'home' && page !== '404') {
 }
 const tabs = document.createElement('nav');
 tabs.className = 'tabbar'; tabs.setAttribute('aria-label', 'Pages');
-tabs.innerHTML = [['/dashboard', 'Dashboard', 'dashboard', I.dash], ['/app', 'Board', 'app', I.bolt], ['/terminal', 'Terminal', 'terminal', I.coin], ['/docs', 'Docs', 'docs', I.doc]].map(([h, t, id, svg]) => `<a href="${h}"${id === page ? ' aria-current="page"' : ''}>${svg}<span>${t}</span></a>`).join('');
+tabs.innerHTML = [['/dashboard', 'Dashboard', 'dashboard', I.dash], ['/app', 'Board', 'app', I.bolt], ['/agent', 'Agent', 'agent', I.bot], ['/terminal', 'Terminal', 'terminal', I.coin], ['/docs', 'Docs', 'docs', I.doc]].map(([h, t, id, svg]) => `<a href="${h}"${id === page ? ' aria-current="page"' : ''}>${svg}<span>${t}</span></a>`).join('');
 document.body.append(tabs);
 
 const foot = document.querySelector('[data-shell="footer"]');
@@ -60,7 +60,7 @@ if (foot) {
   foot.className = 'foot';
   foot.innerHTML = `<div class="foot__in"><b>ponflash</b>
     ${TOKEN.ca && TOKEN.buyUrl ? `<a href="${TOKEN.buyUrl}" target="_blank" rel="noopener noreferrer">Buy $${TOKEN.symbol}</a><button type="button" data-copy-ca>Copy CA</button>` : ''}
-    <a href="/dashboard">Dashboard</a><a href="/app">Flash board</a><a href="/terminal">Terminal</a><a href="/docs">Docs</a>${ENGINE.address ? `<a href="${CHAIN.explorer}/address/${ENGINE.address}" target="_blank" rel="noopener noreferrer">Contract</a>` : ''}
+    <a href="/dashboard">Dashboard</a><a href="/app">Flash board</a><a href="/agent">Agent</a><a href="/terminal">Terminal</a><a href="/docs">Docs</a>${ENGINE.address ? `<a href="${CHAIN.explorer}/address/${ENGINE.address}" target="_blank" rel="noopener noreferrer">Contract</a>` : ''}
     <a href="${SOCIAL.github}" target="_blank" rel="noopener noreferrer">GitHub</a><a href="${SOCIAL.x}" target="_blank" rel="noopener noreferrer">X</a><a class="foot__pons" href="${PONS.docs}" target="_blank" rel="noopener noreferrer">Powered by Pons API</a></div>`;
   const copy = foot.querySelector('[data-copy-ca]');
   if (copy) copy.addEventListener('click', () => navigator.clipboard.writeText(TOKEN.ca).then(() => toast('CA copied'), () => toast('Copy failed', { kind: 'error' })));

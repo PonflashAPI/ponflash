@@ -32,9 +32,9 @@ export function loopsFor(coin, ethUsd) {
 }
 
 /** The best exact result for each of the likeliest loops, best first. */
-export async function quoteLoops(coin, ethUsd, { routes = 10, signal } = {}) {
+export async function quoteLoops(coin, ethUsd, { routes = 10, maxUsd = Infinity, signal } = {}) {
   const list = loopsFor(coin, ethUsd).slice(0, routes);
-  const entries = list.flatMap((route) => SIZES.filter((s) => s <= route.capacityUsd * 0.9).map((usd) => ({ route, usd, amountIn: E.toStartUnits(usd, route, ethUsd) })));
+  const entries = list.flatMap((route) => SIZES.filter((s) => s <= maxUsd && s <= route.capacityUsd * 0.9).map((usd) => ({ route, usd, amountIn: E.toStartUnits(usd, route, ethUsd) })));
   if (!entries.length) return [];
   const res = await E.quoteMany(entries, { signal });
   const best = new Map();
