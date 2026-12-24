@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Docs · Ponflash</title>
+<meta name="description" content="How Ponflash works: the flash cycle, the PonFlash contract, how Pons decides what may trade, fees and risks.">
+<meta name="theme-color" content="#030b06">
+<link rel="canonical" href="https://ponflash.com/docs">
+<meta property="og:url" content="https://ponflash.com/docs">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Docs · Ponflash">
+<meta property="og:description" content="How Ponflash works: the flash cycle, the PonFlash contract, how Pons decides what may trade, fees and risks.">
+<meta property="og:image" content="https://ponflash.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PonflashAPI">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/brand/favicon-96.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<link rel="preload" href="/fonts/dejavu-sans-mono-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/docs.css">
+<script type="module" src="/js/docs.js"></script>
+</head>
+<body data-page="docs">
+<header data-shell="nav"></header>
+<main class="docs">
+  <aside class="docs__toc" aria-label="On this page"><a href="#start">Start</a><a href="#cycle">The flash cycle</a><a href="#pons">What Pons decides</a><a href="#coins">Pons coins</a><a href="#contract">The contract</a><a href="#call">Call it yourself</a><a href="#fees">Fees and risks</a><a href="#data">Where numbers come from</a></aside>
+  <article>
+    <h1>Docs</h1>
+    <p class="lead">Ponflash is flash arbitrage for Pons coins and Pons-approved assets on Robinhood Chain. You bring gas. The size is borrowed.</p>
+
+    <h2 id="start">Start</h2>
+    <ol><li>Put a little ETH on Robinhood Chain in your wallet. Gas is the only cost of trying.</li><li>Open the <a href="/app">flash board</a> for approved assets, or <a href="/terminal?tab=loops">coin loops</a> for Pons coins.</li><li>Pick a route. The number you see is a full cycle simulated on the latest block.</li><li>If it pays, run it. The site checks once more before your wallet asks you to sign.</li></ol>
+
+    <h2 id="cycle">The flash cycle</h2>
+    <p>One transaction does all of this, in order:</p>
+    <pre>borrow  ETH or USDG from the Uniswap v4 PoolManager
+buy     the coin in the cheaper pool
+sell    it in the dearer pool
+convert through WETH/USDG when the pools are priced differently
+repay   the loan
+share   10% to the treasury, 90% to you</pre>
+    <p>If the last amount is not larger than the first, the contract reverts with <code>Unprofitable</code>. If it is larger but below your minimum, it reverts with <code>MinProfit</code>. In both cases no tokens move and you pay for gas.</p>
+
+    <h2 id="pons">What Pons decides</h2>
+    <p>PonFlash trades a token only when at least one of these is true at that moment:</p>
+    <ul><li>The Pons factory approves it as a pair asset. This is the list the Pons API serves at <code>/v1/quote-assets</code>.</li><li>The current or v2 Pons factory launched it.</li><li>It is PONS, ETH, WETH or USDG.</li></ul>
+    <p>The check runs on chain in every cycle. The owner of PonFlash cannot add a token.</p>
+
+    <h2 id="coins">Pons coins</h2>
+    <p>A new coin starts in one Uniswap v4 pool run by Pons, which charges at least 1% on each side of a trade. Anyone can open more pools for it. Once a second ETH or USDG pool exists, its price can drift from the first, and that drift is what a loop trades. After fees most drifts are too small. Loops show the real result either way.</p>
+    <p>The buy and sell box in the terminal is separate from flashes. It sends a normal swap from your wallet to Uniswap's router, with a minimum you choose. Selling needs up to two approvals first, for the exact amount.</p>
+
+    <h2 id="contract">The contract</h2>
+    <dl class="facts" id="facts"></dl>
+    <p>PonFlash has no upgrade path, holds no balance between transactions and takes no token approvals from you. The owner can change the fee up to 20%, change the treasury, pause new cycles, and return tokens sent to the contract by mistake.</p>
+
+    <h2 id="call">Call it yourself</h2>
+    <p>Bots can use the contract directly. A leg with <code>pool</code> set to zero is a v4 pool named by its key. Any other value is a v3 pool.</p>
+    <pre>struct Leg { address pool; address tokenIn; address tokenOut;
+             uint24 fee; int24 tickSpacing; address hooks; }
+
+function flash(Leg[] route, address start, uint256 amountIn,
+               uint256 minProfit, address to, uint256 deadline)
+
+function quote(Leg[] route, address start, uint256 amountIn)
+               returns (uint256 amountOut)       // use eth_call
+function quoteMany(Leg[][] routes, address[] starts, uint256[] amounts)
+               returns (uint256[] amountOut, bool[] ok)
+function isPons(address token) returns (bool)</pre>
+
+    <h2 id="fees">Fees and risks</h2>
+    <ul><li>A landed cycle pays 10% of its profit to the treasury. A reverted cycle pays nothing but gas.</li><li>Pool fees are already inside every number shown.</li><li>Gaps are short-lived. Someone else can take one between your quote and your transaction, and then yours reverts.</li><li>Pons coins are volatile and most lose their value. Do not buy what you cannot afford to lose.</li><li>PonFlash has automated tests on real pools but no outside audit.</li><li>Ponflash is an independent project built on the public Pons API. Pons and Robinhood do not run it. Nothing here is financial advice.</li></ul>
+
+    <h2 id="data">Where numbers come from</h2>
+    <ul><li>Quotes, loop results, charts and trades are read from Robinhood Chain.</li><li>New coins come from the Pons factory's launch events.</li><li>Approved assets and service status come from the Pons API.</li><li>Volume, market cap, liquidity totals and pictures come from DexScreener. GeckoTerminal helps find busy coins.</li></ul>
+  </article>
+</main>
+<footer data-shell="footer"></footer>
+</body>
+</html>

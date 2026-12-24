@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dashboard · Ponflash</title>
+<meta name="description" content="PonFlash on chain, live: cycles landed, profit paid, the closest gaps, Pons coin loops and new launches.">
+<meta name="theme-color" content="#030b06">
+<link rel="canonical" href="https://ponflash.com/dashboard">
+<meta property="og:url" content="https://ponflash.com/dashboard">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dashboard · Ponflash">
+<meta property="og:description" content="PonFlash on chain, live: cycles landed, profit paid, the closest gaps, Pons coin loops and new launches.">
+<meta property="og:image" content="https://ponflash.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PonflashAPI">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/brand/favicon-96.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<link rel="preload" href="/fonts/dejavu-sans-mono-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/dash.css">
+<link rel="preload" href="/api/board" as="fetch" crossorigin>
+<link rel="modulepreload" href="/js/shell.js">
+<link rel="modulepreload" href="/js/config.js">
+<link rel="modulepreload" href="/js/backdrop.js">
+<link rel="modulepreload" href="/js/abi.js">
+<link rel="modulepreload" href="/js/rpc.js">
+<link rel="modulepreload" href="/js/chain.js">
+<link rel="modulepreload" href="/js/engine.js">
+<link rel="modulepreload" href="/js/pons.js">
+<link rel="modulepreload" href="/js/verify.js">
+<link rel="modulepreload" href="/js/loops.js">
+<link rel="modulepreload" href="/js/pic.js">
+<link rel="modulepreload" href="/js/format.js">
+<script type="module" src="/js/dash.js"></script>
+</head>
+<body data-page="dashboard">
+<header data-shell="nav"></header>
+<main class="dash">
+  <header class="dash__top"><div><h1>Dashboard</h1><p id="d-state">Reading the PonFlash contract.</p></div><div class="dash__pal"><canvas id="mascot" aria-hidden="true"></canvas><div id="pal-spot"></div></div></header>
+  <dl class="tiles card" id="tiles">
+    <div><dt>Cycles landed</dt><dd data-d="cycles">…</dd></div><div><dt>Profit found, ETH</dt><dd data-d="eth">…</dd></div><div><dt>Profit found, USDG</dt><dd data-d="usdg">…</dd></div><div><dt>Fee on profit</dt><dd data-d="fee">…</dd></div><div><dt>Gas price</dt><dd data-d="gas">…</dd></div>
+  </dl>
+  <section class="card a"><h2>Closest gaps on the board</h2><p class="note" id="n-gaps">Quoting the closest markets.</p><div id="gaps" class="bars"></div><a class="more" href="/app">Open flash board</a></section>
+  <section class="card b"><h2>Coin loops</h2><p class="note" id="n-loops">Counting pools of the busiest Pons coins.</p><div id="loops" class="bars"></div><a class="more" href="/terminal?tab=loops">Open coin loops</a></section>
+  <section class="card c"><h2>Busiest Pons coins</h2><p class="note">Volume in the last 24 hours, from DexScreener.</p><div id="busy" class="bars"></div><a class="more" href="/terminal?tab=hot">See all</a></section>
+  <section class="card d"><h2>Just launched</h2><p class="note">From the Pons factory, newest first.</p><ul id="new" class="mini"></ul><a class="more" href="/terminal">See all</a></section>
+  <section class="card e"><h2>Pons API</h2><dl class="kv"><div><dt>Taking launches</dt><dd data-d="open">…</dd></div><div><dt>Approved assets</dt><dd data-d="assets">…</dd></div><div><dt>In the queue</dt><dd data-d="queue">…</dd></div></dl></section>
+  <section class="card f"><h2>Latest cycles</h2><ul id="cycles" class="mini"><li class="note">Reading Flash events.</li></ul></section>
+</main>
+<footer data-shell="footer"></footer>
+</body>
+</html>

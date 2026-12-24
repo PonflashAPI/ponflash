@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ponflash · The first flash arbitrage with Pons API</title>
+<meta name="description" content="Ponflash finds the same Pons coin or asset at two prices, borrows the size, trades both pools and repays in one transaction on Robinhood Chain.">
+<meta name="theme-color" content="#030b06">
+<link rel="canonical" href="https://ponflash.com/">
+<meta property="og:url" content="https://ponflash.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ponflash · The first flash arbitrage with Pons API">
+<meta property="og:description" content="Ponflash finds the same Pons coin or asset at two prices, borrows the size, trades both pools and repays in one transaction on Robinhood Chain.">
+<meta property="og:image" content="https://ponflash.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PonflashAPI">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/brand/favicon-96.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<link rel="preload" href="/fonts/dejavu-sans-mono-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/home.css">
+<script src="/js/first.js"></script>
+<link rel="preload" href="/api/board" as="fetch" crossorigin>
+<link rel="modulepreload" href="/js/shell.js">
+<link rel="modulepreload" href="/js/config.js">
+<link rel="modulepreload" href="/js/backdrop.js">
+<link rel="modulepreload" href="/js/chain.js">
+<link rel="modulepreload" href="/js/rpc.js">
+<link rel="modulepreload" href="/js/engine.js">
+<link rel="modulepreload" href="/js/abi.js">
+<link rel="modulepreload" href="/js/pons.js">
+<link rel="modulepreload" href="/js/verify.js">
+<link rel="modulepreload" href="/js/pic.js">
+<link rel="modulepreload" href="/js/format.js">
+<script type="module" src="/js/home.js"></script>
+</head>
+<body data-page="home">
+<div class="opening" aria-hidden="true"><i></i><i></i><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M62 -2 44 46 56 46 38 102" pathLength="1"/></svg></div>
+<header data-shell="nav"></header>
+<main>
+<div class="runway">
+  <section class="hero" aria-label="Ponflash">
+    <div class="hero__disc" aria-hidden="true"></div>
+    <canvas id="mascot" aria-hidden="true"></canvas>
+    <div class="hero__copy">
+      <h1>First flash<br>arbitrage<br>with <em>Pons API</em></h1>
+      <p class="hero__sub"><b>Same coin, two prices, one transaction.</b> <span>Ponflash borrows the size, buys the cheap pool, sells the dear one, repays the loan and hands you the difference.</span></p>
+      <div class="hero__cta"><a class="pill" href="/app">Open flash board</a><a class="pill pill--line" href="/terminal">Coin terminal</a></div>
+    </div>
+    <div class="hero__spot"><button class="hero__poke" type="button" aria-label="Make the Ponflash mascot sprint"></button></div>
+    <nav class="ribbon" id="ribbon" aria-label="Live Pons coins"></nav>
+    <dl class="fig">
+      <div><dt>assets approved by Pons</dt><dd data-n="assets">…</dd></div>
+      <div><dt>markets on the board</dt><dd data-n="markets">…</dd></div>
+      <div><dt>live pools read</dt><dd data-n="pools">…</dd></div>
+      <div><dt>latest block</dt><dd data-n="block">…</dd></div>
+    </dl>
+  </section>
+</div>
+
+<section class="sec" id="board">
+  <div class="wrap">
+    <h2 data-rise>Where the prices disagree</h2>
+    <p class="lede" data-rise>The closest calls right now, each run through the PonFlash contract at its best small size. Lime means it pays. In most blocks nothing does, and gaps close in seconds.</p>
+    <div class="board" data-rise>
+      <div class="board__top"><span data-n="when">Reading the chain</span><span>Exact result, before gas</span></div>
+      <div class="board__rows"><p class="board__note">Quoting the closest markets.</p></div>
+    </div>
+    <p class="after" data-rise><a class="pill" href="/app">See every market</a></p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap first">
+    <h2 data-rise>What the first one does</h2>
+    <div class="flow" data-rise>
+      <svg class="flow__wire" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60H215L235 18 262 102 282 60H465L485 18 512 102 532 60H715L735 18 762 102 782 60H1000"/><path class="spark" pathLength="1" d="M0 60H215L235 18 262 102 282 60H465L485 18 512 102 532 60H715L735 18 762 102 782 60H1000"/></svg>
+      <ol>
+        <li><h3>Ask Pons</h3><p>The Pons API lists the assets it approves. The Pons factory on chain names every coin it launched. Nothing else can trade here.</p></li>
+        <li><h3>Borrow</h3><p>PonFlash takes the whole size from the Uniswap v4 PoolManager. It lends for the length of a transaction at no charge.</p></li>
+        <li><h3>Trade both pools</h3><p>Buy where it is cheap, sell where it is dear, through v4 and v3 pools in any mix, two to four swaps.</p></li>
+        <li><h3>Repay and keep</h3><p>The loan goes back and 90% of what is left lands in your wallet. If nothing is left, everything reverts.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2 data-rise>Fresh from the Pons factory</h2>
+    <p class="lede" data-rise>Coins people launched on Pons in the last few minutes. Open one for its live chart, trades and any loop between its pools.</p>
+    <div class="fresh" id="fresh" data-rise></div>
+    <p class="after" data-rise><a class="pill" href="/terminal">Open the terminal</a></p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap api">
+    <div data-rise>
+      <h2>Two ways to ask Pons</h2>
+      <p class="lede">The site reads the public Pons API for approved assets. The contract does not take the site's word for it: before each trade it asks the Pons factory again, on chain. If Pons drops an asset, cycles through it stop in the same block.</p>
+      <p class="after"><a class="pill pill--line" href="/docs#pons">How the check works</a></p>
+    </div>
+    <div class="term card" data-rise tabindex="0" role="region" aria-label="Live answers from the Pons API"><pre><span class="c">$ curl launchapi.ponsfamily.com/v1/quote-assets</span>
+<span id="term-assets">…</span>
+
+<span class="c">$ curl launchapi.ponsfamily.com/v1/status</span>
+<span id="term-status">…</span></pre></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2 data-rise>Fair questions</h2>
+    <div class="faq" data-rise>
+      <details><summary>Do I need money to start?</summary><p>Only a little ETH on Robinhood Chain for gas. The trade size is borrowed and repaid inside the same transaction.</p></details>
+      <details><summary>Is the profit guaranteed?</summary><p>No. Other bots watch the same pools, and most gaps are smaller than the pool fees. The board shows the exact result at the latest block, and a cycle that no longer pays reverts. A reverted cycle still costs gas.</p></details>
+      <details><summary>What does Ponflash charge?</summary><p>10% of the profit on a cycle that lands. Nothing on one that reverts, and never a cut of the size. Plain buys and sells in the terminal carry no Ponflash fee.</p></details>
+      <details><summary>Can I flash any Pons coin?</summary><p>Any coin with two or more ETH or USDG pools. A coin in a single pool has only one price, so there is nothing to trade against yet. The terminal lists the ones that qualify.</p></details>
+      <details><summary>Can I read the contract?</summary><p>Yes. The source is published and matches the deployed code exactly. The address and links are in the <a href="/docs#contract">docs</a>.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer data-shell="footer"></footer>
+</body>
+</html>

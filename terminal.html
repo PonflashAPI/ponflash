@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pons coin terminal · Ponflash</title>
+<meta name="description" content="New Pons launches, live charts and trades, and flash loops between the pools of the same coin on Robinhood Chain.">
+<meta name="theme-color" content="#ccff00">
+<link rel="canonical" href="https://ponflash.com/terminal">
+<meta property="og:url" content="https://ponflash.com/terminal">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pons coin terminal · Ponflash">
+<meta property="og:description" content="New Pons launches, live charts and trades, and flash loops between the pools of the same coin on Robinhood Chain.">
+<meta property="og:image" content="https://ponflash.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PonflashAPI">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/brand/favicon-96.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<link rel="preload" href="/fonts/dejavu-sans-mono-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/terminal.css">
+<script type="module" src="/js/terminal.js"></script>
+</head>
+<body data-page="terminal">
+<header data-shell="nav"></header>
+<main class="tm" data-view="list">
+  <section class="tm__list" aria-label="Pons coins">
+    <h1>Pons coins</h1>
+    <div class="tabs" role="group" aria-label="Which coins">
+      <button type="button" data-tab="fresh" aria-pressed="true">New</button><button type="button" data-tab="hot" aria-pressed="false">Busy</button><button type="button" data-tab="loops" aria-pressed="false">Loops</button>
+    </div>
+    <input id="find" type="search" placeholder="Name, symbol or address" aria-label="Find a coin" autocomplete="off" spellcheck="false">
+    <p class="hint" id="list-note" aria-live="polite">Reading the Pons factory.</p>
+    <ul id="list"></ul>
+  </section>
+  <section class="tm__coin" id="coin" aria-label="Coin" hidden>
+    <button type="button" class="back" id="back">All coins</button>
+    <header class="ch"><span class="pic" id="c-pic"></span><div class="ch__id"><h2 id="c-sym"></h2><p id="c-name"></p></div><p class="ch__price"><b id="c-price"></b><span id="c-chg"></span></p></header>
+    <dl class="stats" id="c-stats"></dl>
+    <p class="links" id="c-links"></p>
+    <div class="chart">
+      <div class="chart__bar"><label class="sr-only" for="pool">Pool</label><select id="pool"></select><div class="tabs tabs--sm" role="group" aria-label="Chart window"><button type="button" data-w="1h" aria-pressed="false">1h</button><button type="button" data-w="6h" aria-pressed="false">6h</button><button type="button" data-w="1d" aria-pressed="true">1d</button><button type="button" data-w="7d" aria-pressed="false">7d</button></div></div>
+      <div class="chart__box"><canvas id="chart" role="img" aria-label="Price chart"></canvas><p id="chart-note"></p><p id="chart-tip" hidden></p></div>
+    </div>
+    <h3>Trades</h3>
+    <div class="scroll"><table class="tb"><thead><tr><th>When</th><th>Side</th><th>Value</th><th>Coins</th><th>Price</th><th>Tx</th></tr></thead><tbody id="trades"></tbody></table></div>
+  </section>
+  <aside class="tm__side" id="side" hidden>
+    <form class="box" id="trade" autocomplete="off" novalidate>
+      <div class="tabs tabs--two" role="group" aria-label="Side"><button type="button" data-side="buy" aria-pressed="true">Buy</button><button type="button" data-side="sell" aria-pressed="false">Sell</button></div>
+      <label for="amount">Amount <span id="have"></span></label>
+      <div class="amt"><input id="amount" inputmode="decimal" placeholder="0"><b id="unit"></b></div>
+      <div class="quick" id="quick"></div>
+      <label for="slip">Accept at most</label>
+      <select id="slip"><option value="1">1% less than quoted</option><option value="3" selected>3% less than quoted</option><option value="10">10% less than quoted</option></select>
+      <p class="out" id="out" aria-live="polite"></p>
+      <button class="btn btn--block" id="go" type="submit">Connect a wallet</button>
+      <p class="hint" id="trade-note">Trades go straight to Uniswap from your wallet. Ponflash adds no fee.</p>
+    </form>
+    <div class="box">
+      <h3>Flash loops</h3>
+      <p class="hint" id="loop-note"></p>
+      <ul id="loops"></ul>
+    </div>
+  </aside>
+</main>
+<dialog id="wallets" aria-labelledby="w-title"><h2 id="w-title">Connect a wallet</h2><div id="w-list"></div><p class="hint" id="w-msg" role="status"></p><button type="button" id="w-close">Close</button></dialog>
+<footer data-shell="footer"></footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "ponflash",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ponflash: flash arbitrage on Robinhood Chain with the Pons API.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node tools/dev.mjs",
+    "scan": "node tools/scan-pools.mjs",
+    "test": "node --test tools/pons.test.mjs tools/logos.test.mjs tools/hedge.test.mjs",
+    "build:3d": "esbuild src/hero3d.js --bundle --minify --format=esm --target=es2022 --outfile=js/hero3d.js"
+  },
+  "dependencies": {
+    "dejavu-fonts-ttf": "^2.37.3",
+    "ethers": "^6.13.4",
+    "sharp": "^0.35.6",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
