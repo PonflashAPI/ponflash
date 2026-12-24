@@ -1,0 +1,7 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Ponflash promo</title>
+<style>@font-face{font-family:PF;font-weight:700;src:url(/fonts/dejavu-sans-mono-700.woff2)}html,body{margin:0;background:#020805;overflow:hidden}canvas,#flash,#vig{position:absolute;left:0;top:0;width:1920px;height:1080px}#flash{background:#f3ffd2;opacity:0}#vig{background:radial-gradient(1300px 820px at 50% 50%,transparent 58%,rgba(0,0,0,.6))}</style>
+<body><canvas></canvas><div id="vig"></div><div id="flash"></div>
+<script>let s=7;Math.random=()=>((s=(s*16807)%2147483647)/2147483647)</script>
+<script type="module">await document.fonts.load('700 40px PF');await import('./film.js')</script>
