@@ -1,0 +1,11 @@
+# Anchored patterns only. On Vercel an unanchored pattern matches at every depth.
+/contracts
+/tools
+/src
+/.claude
+/.env*
+/node_modules
+/README.md
+/.git
+/.shots
+/media
