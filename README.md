@@ -19,6 +19,7 @@ CA: `0x865E1a3609B7F7E59075123Ac7fABD3b46412A1f` on Robinhood Chain. [Buy on Pon
 | --- | --- |
 | [Flash board](https://ponflash.com/app) | 40 approved assets across 107 pools. Shows each gap, the exact result from the contract, and runs the cycle from your wallet. |
 | [Terminal](https://ponflash.com/terminal) | New and busy Pons coins with charts, live trades, a buy and sell box, and flash loops between a coin's pools. |
+| [Agent](https://ponflash.com/agent) | Watches the board and coin loops by your rules, explains each decision, asks your wallet to sign. |
 | [Dashboard](https://ponflash.com/dashboard) | Contract state, landed cycles, best gaps, busy coins and Pons API status. |
 | [Docs](https://ponflash.com/docs) | How a cycle works, how to call the contract from a bot, fees and risks. |
 
@@ -99,7 +100,7 @@ They click through the real pages in headless Chrome and land signed transaction
 node tools/rpc-local.mjs                                                    # terminal 1
 anvil --fork-url http://127.0.0.1:8670 --port 8673 --chain-id 4663 --auto-impersonate   # terminal 2
 npm run dev                                                                 # terminal 3
-node tools/e2e-app.mjs board       # also: terminal, dashboard
+node tools/e2e-app.mjs board       # also: terminal, agent, dashboard
 node tools/e2e-coins.mjs trade     # also: flash
 ```
 

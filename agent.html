@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agent · Ponflash</title>
+<meta name="description" content="An agent that watches the flash board and coin loops by your rules and brings your wallet a transaction only when they hold.">
+<meta name="theme-color" content="#030b06">
+<link rel="canonical" href="https://ponflash.com/agent">
+<meta property="og:url" content="https://ponflash.com/agent">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agent · Ponflash">
+<meta property="og:description" content="An agent that watches the flash board and coin loops by your rules and brings your wallet a transaction only when they hold.">
+<meta property="og:image" content="https://ponflash.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PonflashAPI">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/brand/favicon-96.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<link rel="preload" href="/fonts/dejavu-sans-mono-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/dash.css">
+<link rel="stylesheet" href="/css/agent.css">
+<link rel="preload" href="/api/board" as="fetch" crossorigin>
+<link rel="modulepreload" href="/js/shell.js">
+<link rel="modulepreload" href="/js/config.js">
+<link rel="modulepreload" href="/js/backdrop.js">
+<link rel="modulepreload" href="/js/abi.js">
+<link rel="modulepreload" href="/js/rpc.js">
+<link rel="modulepreload" href="/js/chain.js">
+<link rel="modulepreload" href="/js/engine.js">
+<link rel="modulepreload" href="/js/pons.js">
+<link rel="modulepreload" href="/js/verify.js">
+<link rel="modulepreload" href="/js/loops.js">
+<link rel="modulepreload" href="/js/wallet.js">
+<link rel="modulepreload" href="/js/agent-brain.js">
+<link rel="modulepreload" href="/js/format.js">
+<script type="module" src="/js/agent.js"></script>
+</head>
+<body data-page="agent" data-agent="off">
+<header data-shell="nav"></header>
+<main class="dash ag">
+  <header class="dash__top"><div><h1>Agent</h1><p>It watches by your rules. You sign.</p></div><div class="dash__pal"><canvas id="mascot" aria-hidden="true"></canvas><div id="pal-spot"></div></div></header>
+  <section class="card ag__now">
+    <div class="ag__state"><i aria-hidden="true"></i><h2 id="state" role="status">Off duty</h2></div>
+    <p id="why">Set your rules, then start it. Watching is free and needs no wallet.</p>
+    <div class="ag__act"><button class="btn" id="sign" type="button" hidden>Sign it</button><button class="pill" id="power" type="button">Start watching</button></div>
+    <div id="find" hidden><p class="note" id="find-kind"></p><h3 id="find-name"></h3><dl class="kv" id="find-rows"></dl></div>
+  </section>
+  <form class="card ag__rules" id="rules" autocomplete="off">
+    <h2>Your rules</h2>
+    <label><span>Least left for me ($)<small>After our fee and gas</small></span><input name="minNet" type="number" inputmode="decimal" min="0.01" max="10000" step="any"></label>
+    <label><span>Most to borrow ($)<small>Repaid in the same transaction</small></span><input name="maxSize" type="number" inputmode="decimal" min="5" max="10000" step="any"></label>
+    <label><span>Watch</span><select name="watch"><option value="both">Both</option><option value="board">Board</option><option value="coins">Coins</option></select></label>
+    <label class="wide"><span>Revert if I would get less than <output id="guard-out"></output> of the quote</span><input name="guard" type="range" min="10" max="95" step="5"></label>
+    <label><span>Signature requests per watch</span><input name="limit" type="number" inputmode="numeric" min="1" max="20" step="1"></label>
+    <label class="tick"><input name="ask" type="checkbox"><span>Open my wallet by itself when it finds one<small>You still confirm there</small></span></label>
+  </form>
+  <section class="card ag__log"><h2>What it decided</h2><ol id="log" aria-label="Decisions, newest first"><li class="empty note">Each round lands here with the reason.</li></ol></section>
+  <section class="card ag__sum"><h2>This visit</h2><dl class="kv"><div><dt>Rounds</dt><dd id="t-rounds">0</dd></div><div><dt>Loops quoted</dt><dd id="t-routes">0</dd></div><div><dt>Signatures asked</dt><dd id="t-asked">0</dd></div><div><dt>Cycles landed</dt><dd id="t-landed">0</dd></div><div><dt>Received, before gas</dt><dd id="t-made">$0.00</dd></div></dl>
+    <p class="note">It runs in this tab and stops when you close it. It follows your rules with plain arithmetic on live quotes: no guessing, no price predictions. Most rounds end with a pass. <a href="/docs#agent">How it works</a></p></section>
+</main>
+<dialog id="wallets" aria-labelledby="w-title"><h2 id="w-title">Connect a wallet</h2><div id="w-list"></div><p class="note" id="w-msg" role="status"></p><button type="button" id="w-close">Close</button></dialog>
+<footer data-shell="footer"></footer>
+</body>
+</html>

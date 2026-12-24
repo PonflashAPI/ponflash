@@ -25,7 +25,7 @@
 <body data-page="docs">
 <header data-shell="nav"></header>
 <main class="docs">
-  <aside class="docs__toc" aria-label="On this page"><a href="#start">Start</a><a href="#cycle">The flash cycle</a><a href="#pons">What Pons decides</a><a href="#coins">Pons coins</a><a href="#contract">Engine contract</a><a href="#call">Call it yourself</a><a href="#fees">Fees and risks</a><a href="#data">Where numbers come from</a></aside>
+  <aside class="docs__toc" aria-label="On this page"><a href="#start">Start</a><a href="#cycle">The flash cycle</a><a href="#pons">What Pons decides</a><a href="#coins">Pons coins</a><a href="#agent">The agent</a><a href="#contract">Engine contract</a><a href="#call">Call it yourself</a><a href="#fees">Fees and risks</a><a href="#data">Where numbers come from</a></aside>
   <article>
     <h1>Docs</h1>
     <p class="lead">Ponflash is flash arbitrage for Pons coins and Pons-approved assets on Robinhood Chain. You bring gas. The size is borrowed.</p>
@@ -51,6 +51,10 @@ share   10% to the treasury, 90% to you</pre>
     <h2 id="coins">Pons coins</h2>
     <p>A new coin starts in one Uniswap v4 pool run by Pons, which charges at least 1% on each side of a trade. Anyone can open more pools for it. Once a second ETH or USDG pool exists, its price can drift from the first, and that drift is what a loop trades. After fees most drifts are too small. Loops show the real result either way.</p>
     <p>The buy and sell box in the terminal is separate from flashes. It sends a normal swap from your wallet to Uniswap's router, with a minimum you choose. Selling needs up to two approvals first, for the exact amount.</p>
+
+    <h2 id="agent">The agent</h2>
+    <p>The <a href="/agent">agent</a> does the looking for you. Every few seconds it quotes the closest routes on the flash board and three busy Pons coins, takes off our fee and the gas, and checks what is left against your rules.</p>
+    <ul><li>It writes down every decision with the reason. Most of them are a pass.</li><li>When a cycle meets your rules it quotes it again until you sign or the gap closes.</li><li>It cannot sign. Your wallet opens with one transaction and you confirm it there, every time.</li><li>The floor it gives the contract is your guard, and never less than the gas it expects you to pay. Below that the cycle reverts, and a revert still costs gas.</li><li>It runs in your browser tab. Close the tab and it stops. It holds no keys and no funds.</li><li>It compares numbers with rules. It does not predict prices, and it cannot promise that a gap will show up.</li></ul>
 
     <h2 id="contract">The engine contract</h2>
     <p>This contract runs the flash cycles. It is not the $PONFLASH token, which has its own address in the last row.</p>

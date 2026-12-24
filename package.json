@@ -10,7 +10,7 @@
   "scripts": {
     "dev": "node tools/dev.mjs",
     "scan": "node tools/scan-pools.mjs",
-    "test": "node --test tools/pons.test.mjs tools/logos.test.mjs tools/hedge.test.mjs",
+    "test": "node --test tools/agent.test.mjs tools/pons.test.mjs tools/logos.test.mjs tools/hedge.test.mjs",
     "build:3d": "esbuild src/hero3d.js --bundle --minify --format=esm --target=es2022 --outfile=js/hero3d.js"
   },
   "dependencies": {
