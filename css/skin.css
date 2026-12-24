@@ -1,0 +1,58 @@
+/* the app page in Ponflash clothes: loads after css/app.css */
+.ts-container { width: min(1360px, 100% - 2 * clamp(12px, 3vw, 40px)); margin-inline: auto; }
+.app-page { padding-top: 0; }
+.app-field { padding: 6px 0 50px; overflow: visible; }
+.os-window { border-radius: 22px; background: rgba(6, 20, 12, .86); border: 1px solid var(--line-2); overflow: hidden; }
+.os-window__bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: #000; color: var(--lime); padding: 9px 16px 11px; }
+.os-window__title { font-weight: 700; font-size: 15px; letter-spacing: -.02em; }
+.os-window__meta { font-size: 12px; color: var(--on-dark-2); }
+.os-window--dark { background: #04110a; }
+.os-window--dark .os-window__body { color: var(--on-dark); }
+.os-window--pink { background: rgba(6, 20, 12, .86); }
+.app-card__body { padding: 20px 22px 24px; letter-spacing: 0; }
+.app-top__body { padding: 14px 18px 16px; }
+.app-tab, .guard__opt, .app-pick, .os-button, .size-field, .quote, .size-chip, .pick__search { border-radius: 14px; box-shadow: none; }
+.app-tab, .guard__opt { font-weight: 700; font-size: 16px; padding: 10px 20px; border-radius: 999px; letter-spacing: -.02em; }
+.os-button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 18px; border: 1px solid var(--line-2); background: var(--paper); font-weight: 700; font-size: 15px; }
+.os-button--dark { background: var(--lime); color: #04140a; }
+.os-button:hover:not(:disabled) { background: var(--lime); color: inherit; }
+.app-pick { box-shadow: none; background: var(--lime); color: #04140a; }
+.app-pick:hover { color: #04140a; background: #dcff4d; }
+.app-pick__sym { font-size: 22px; font-weight: 700; }
+.app-sub, .quote__label, .app-check, .bd__row--total dt, .kv-px dt, .kv-px dd { font-size: 14px; letter-spacing: -.01em; }
+.app-sub, .stk__sym, .app-item__sym, .pick__sym, .route-stock__sym, .bd__row--total dt, .bd__row--total dd, .quote__big { font-weight: 700; }
+.app-sub--muted { font-weight: 400; }
+.stk__sym, .app-item__sym, .pick__sym { font-size: 15px; }
+.stk__name { font-size: 11px; line-height: 1.3; max-width: 170px; letter-spacing: 0; }
+.route-stock__sym { font-size: 22px; border-radius: 10px; padding: 5px 11px 7px; color: var(--lime); }
+.route-stock__name { font-size: 16px; font-weight: 700; letter-spacing: -.02em; }
+.chip { font-size: 12px; padding: 4px 9px; border-radius: 999px; font-weight: 700; letter-spacing: 0; }
+.engine-pill { font-size: 13px; padding: 6px 12px; border-radius: 999px; }
+.engine-pill__dot { border-radius: 50%; }
+.app-logo { border: 0; border-radius: 7px; width: 28px; height: 28px; background: var(--grey-1); }
+.app-logo--lg { width: 40px; height: 40px; border-radius: 11px; }
+.route__radio { border-radius: 50%; }
+.route__label { font-size: 14px; letter-spacing: -.01em; }
+.app-more { font-size: 14px; }
+.size-field__cur { font-size: 22px; }
+.pools td:first-child { font-size: 13px; }
+.strip__mark, .engine-pill__dot, .mini__mark { border-radius: 50%; }
+.app-run { height: auto; min-height: 60px; font-size: 19px; line-height: 1.1; border-radius: 999px; }
+.app-action__note { font-size: 13px; }
+.app-fine, .app-top__label, .app-tabs-note, .route__sub, .quote__note, .pools-note, .app-item__sub, .route-stock__sub, .app-pick__sub { letter-spacing: 0; font-weight: 400; }
+.app-top__label { text-transform: none; font-size: 12px; }
+.scan th, .pools th { text-transform: none; letter-spacing: 0; font-size: 12px; }
+.app-x { width: 24px; height: 24px; border-radius: 50%; }
+.wallets__msg.is-err { border-radius: 10px; }
+.scan tbody tr.is-sel .stk__name { color: inherit; }
+.pons-link { display: inline-block; margin-top: 8px; font-weight: 700; color: inherit; }
+.app-tabs { flex-wrap: wrap; }
+.app-foot { display: none; }
+@media (max-width: 809px) { .app-card__body { padding: 14px 12px 18px; } .app-top__body { padding: 12px; } .app-field { padding: 0 0 30px; } .app-tab { padding: 9px 16px; } .app-pick__sym { font-size: 20px; } }
+.app-side-win .kv-px { padding: 12px 18px 16px; line-height: 1.75; }
+.app-list { padding: 10px 14px 14px; }
+.app-list .app-empty { padding: 6px 2px; }
+
+.app-pick, .app-pick * { color: #04140a; }
+@media (min-width: 861px) and (max-width: 1700px) { .scan .c-pools { display: none; } .scan td.c-route { max-width: 190px; overflow: hidden; text-overflow: ellipsis; } .scan th, .scan td { padding-inline: 6px; } }
+@media (max-width: 860px) { .scan .c-spread { display: none; } }

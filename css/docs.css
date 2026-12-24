@@ -1,0 +1,19 @@
+.docs { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); padding: 34px clamp(16px, 3vw, 48px) 80px; max-width: 1180px; }
+.docs__toc { position: sticky; top: 100px; align-self: start; display: grid; gap: 2px; font-size: 14px; }
+.docs__toc a { padding: 8px 0 8px 14px; text-decoration: none; border-left: 2px solid var(--line); color: var(--on-dark-2); }
+.docs__toc a:hover, .docs__toc a[aria-current] { border-color: var(--lime); color: var(--lime); }
+.docs article { background: rgba(3, 11, 6, .82); border: 1px solid var(--line); border-radius: 26px; padding: clamp(20px, 4vw, 52px); min-width: 0; }
+.docs h1 { font-size: clamp(40px, 5vw, 68px); }
+.docs .lead { font-size: 19px; margin-top: 18px; max-width: 52ch; }
+.docs h2 { font-size: 28px; color: var(--lime); margin: 56px 0 16px; scroll-margin-top: 92px; }
+.docs p, .docs li { max-width: 68ch; }
+.docs p + p, .docs pre + p, .docs ul + p, .docs dl + p { margin-top: 14px; }
+.docs ol, .docs ul { display: grid; gap: 10px; margin: 14px 0; padding-left: 26px; }
+.docs ol { list-style: decimal; } .docs ul { list-style: disc; } .docs li::marker { color: var(--lime); }
+.docs article a { color: var(--lime); text-underline-offset: 4px; }
+.docs code { background: rgba(204, 255, 0, .1); padding: 2px 6px; border-radius: 6px; font-size: .92em; overflow-wrap: anywhere; }
+.docs pre { margin: 18px 0; padding: 20px; border-radius: 16px; background: #010502; border: 1px solid var(--line); font: 400 13.5px/1.7 var(--mono); overflow-x: auto; color: var(--mint); }
+.facts { display: grid; margin: 14px 0; font-size: 14px; }
+.facts div { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 14px; padding: 11px 0; border-top: 1px solid var(--line); }
+.facts dt { color: var(--on-dark-2); } .facts dd { overflow-wrap: anywhere; }
+@media (max-width: 860px) { .docs { grid-template-columns: minmax(0, 1fr); } .docs__toc { position: static; display: flex; flex-wrap: wrap; gap: 4px 16px; } .docs__toc a { border: 0; padding: 8px 0; text-decoration: underline; text-underline-offset: 4px; } .docs pre { font-size: 12px; padding: 14px; } .facts div { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
