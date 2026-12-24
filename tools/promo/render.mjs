@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Renders a promo film: node tools/promo/render.mjs <out dir> [film|works|use] [--still 1,4,9]
+// Renders a promo film: node tools/promo/render.mjs <out dir> [film|works|use|xmas|yule|year|agent|gift] [--still 1,4,9]
 // The folder needs <film>.wav (sound.py), and board.png u-loops0.png and u-loops.png: 1440x900 shots of the site.
 // Several pages draw their own stretch of frames at once; ffmpeg joins them with the soundtrack (sound.py).
 import http from 'node:http';
@@ -11,7 +11,7 @@ import { build } from 'esbuild';
 import { launchChrome, openPage } from '../lib/cdp.mjs';
 
 const ROOT = fileURLToPath(new URL('../..', import.meta.url)), HERE = fileURLToPath(new URL('.', import.meta.url));
-const OUT = process.argv[2], FILM = /^(film|works|use)$/.test(process.argv[3]) ? process.argv[3] : 'film', LEN = { film: 20, works: 24, use: 21 }[FILM], stills = process.argv.includes('--still') ? process.argv.at(-1).split(',').map(Number) : null;
+const OUT = process.argv[2], FILM = /^(film|works|use|xmas|yule|year|agent|gift)$/.test(process.argv[3]) ? process.argv[3] : 'film', LEN = { film: 20, works: 24, use: 21, xmas: 56, yule: 48, year: 48, agent: 14, gift: 24 }[FILM], stills = process.argv.includes('--still') ? process.argv.at(-1).split(',').map(Number) : null;
 if (!OUT) { console.error('name an output folder'); process.exit(2); }
 await mkdir(join(OUT, FILM), { recursive: true });
 await build({ entryPoints: [join(HERE, FILM + '.js')], bundle: true, format: 'esm', target: 'es2022', loader: { '.ttf': 'binary' }, outfile: join(OUT, 'film.js') });
