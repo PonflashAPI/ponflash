@@ -126,6 +126,19 @@ tools/              dev server, pool scanner and tests
 | `GET /api/market?r=coins` | new and busy Pons coins |
 | `POST /api/rpc` | read-only JSON-RPC to Robinhood Chain. Write methods are refused: transactions go out from your own wallet. |
 
+## Pons in numbers
+
+Read from the Pons factory events on Robinhood Chain, December 2026. Volume is from DefiLlama.
+
+| | |
+| --- | --- |
+| ![769 coins launched on 24 December, the most of any day from 1 to 24 December](img/pons/days.png) | ![564 of 1,078 coins launched in the first 29 hours came through the Pons API](img/pons/api.png) |
+| ![Coins launched against each stock, NVIDIA first with 147](img/pons/pairs.png) | ![Coins launched against food stocks, Coca-Cola first with 7](img/pons/food.png) |
+
+![$3.05B traded through Pons since August](img/pons/volume.png)
+
+The banners are drawn in 3D by `node tools/promo/stats.mjs <work dir> <out dir>`. The numbers are fixed in the code as of 25 December 2026.
+
 ## Where the numbers come from
 
 Quotes, loop results, charts and trades are read from Robinhood Chain. New coins come from the Pons factories' launch events. Approved assets and service status come from the Pons API. Volume, market cap, liquidity totals and pictures come from DexScreener, and GeckoTerminal helps find busy coins.
