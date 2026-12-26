@@ -5,7 +5,10 @@
   "outputDirectory": ".",
   "cleanUrls": true,
   "trailingSlash": false,
-  "redirects": [{ "source": "/launch", "destination": "/terminal", "permanent": false }],
+  "redirects": [
+    { "source": "/launch", "destination": "/terminal", "permanent": false },
+    { "source": "/og.png", "destination": "/og.jpg", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",

@@ -5,7 +5,7 @@
 <p align="center"><b>The first flash arbitrage with Pons API.</b><br>
 <a href="https://ponflash.com">ponflash.com</a> · <a href="https://ponflash.com/docs">Docs</a> · <a href="https://x.com/PonflashAPI">X</a> · <a href="https://robinhoodchain.blockscout.com/address/0x27254B08d9A778d3dc299EB79a05b86e43154999">Contract</a></p>
 
-![Ponflash](og.png)
+![Ponflash](og.jpg)
 
 Ponflash finds the same Pons coin or Pons-approved asset at two prices on Robinhood Chain. It borrows the size, trades both pools and repays the loan in one transaction. You bring gas. If the cycle does not pay, the transaction reverts and no tokens move.
 
