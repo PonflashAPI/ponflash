@@ -1,12 +1,12 @@
 
 :root {
-  --ink: #f1ffe0; --ink-86: rgba(241, 255, 224, .9); --paper: #08170e; --white: #08170e; --grey-1: #0e2416; --grey-2: #17361f; --grey-3: rgba(226, 246, 214, .6);
+  --ink: #f1ffe0; --ink-86: rgba(241, 255, 224, .9); --paper: #081b38; --white: #081b38; --grey-1: #0f294d; --grey-2: #173963; --grey-3: rgba(219, 234, 250, .6);
   --pink: #234d10; --magenta: var(--lime); --border: 1px; --container: var(--max); --font-body: var(--mono); --font-display: var(--mono); --font-pixel: var(--mono); --font-mono: var(--mono);
   --up: #6dff9a;             
   --up-dark: #7be3a8;        
   --line: rgba(190, 255, 120, .16);
   --line-2: rgba(190, 255, 120, .34);
-  --muted: rgba(226, 246, 214, .74);   
+  --muted: rgba(219, 234, 250, .74);
   --app-gap: 20px;
 }
 .app-page { padding-top: 20px; }

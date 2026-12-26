@@ -2,13 +2,13 @@
 .ts-container { width: min(1360px, 100% - 2 * clamp(12px, 3vw, 40px)); margin-inline: auto; }
 .app-page { padding-top: 0; }
 .app-field { padding: 6px 0 50px; overflow: visible; }
-.os-window { border-radius: 22px; background: rgba(6, 20, 12, .86); border: 1px solid var(--line-2); overflow: hidden; }
+.os-window { border-radius: 22px; background: rgba(6, 24, 52, .86); border: 1px solid var(--line-2); overflow: hidden; }
 .os-window__bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: #000; color: var(--lime); padding: 9px 16px 11px; }
 .os-window__title { font-weight: 700; font-size: 15px; letter-spacing: -.02em; }
 .os-window__meta { font-size: 12px; color: var(--on-dark-2); }
-.os-window--dark { background: #04110a; }
+.os-window--dark { background: #04132b; }
 .os-window--dark .os-window__body { color: var(--on-dark); }
-.os-window--pink { background: rgba(6, 20, 12, .86); }
+.os-window--pink { background: rgba(6, 24, 52, .86); }
 .app-card__body { padding: 20px 22px 24px; letter-spacing: 0; }
 .app-top__body { padding: 14px 18px 16px; }
 .app-tab, .guard__opt, .app-pick, .os-button, .size-field, .quote, .size-chip, .pick__search { border-radius: 14px; box-shadow: none; }

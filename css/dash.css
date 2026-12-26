@@ -14,7 +14,7 @@
 .bars { margin-top: 14px; min-height: 60px; }
 .bars a { display: grid; grid-template-columns: 34px minmax(70px, 110px) minmax(0, 1fr) auto; gap: 12px; align-items: center; min-height: 48px; text-decoration: none; border-top: 1px solid var(--line); }
 .bars a:hover, .mini a:hover { background: rgba(204, 255, 0, .07); }
-.bars :is(img, i), .mini :is(img, i) { width: 32px; height: 32px; border-radius: 9px; background: #1a3a22; color: var(--lime); display: grid; place-items: center; font: 700 14px/1 var(--mono); object-fit: cover; }
+.bars :is(img, i), .mini :is(img, i) { width: 32px; height: 32px; border-radius: 9px; background: #17406b; color: var(--lime); display: grid; place-items: center; font: 700 14px/1 var(--mono); object-fit: cover; }
 .bars b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .bars small { color: var(--on-dark-2); font-size: 12.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .bars span { font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
