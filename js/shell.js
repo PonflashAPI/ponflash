@@ -72,5 +72,5 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObse
   const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.remove('will-rise'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
   document.querySelectorAll('[data-rise]').forEach((x) => { if (x.getBoundingClientRect().top > innerHeight) { x.classList.add('will-rise'); io.observe(x); } });
 }
-mountBackdrop({ code: page === 'home' ? 1 : 0.32, fps: page === 'home' ? 30 : 20 });
+mountBackdrop({ dim: page === 'home' || page === '404' ? 0 : page === 'docs' ? 0.55 : 0.42, fps: page === 'home' ? 30 : 20 });
 export const shellReady = Promise.resolve();
